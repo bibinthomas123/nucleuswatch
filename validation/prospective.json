@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-16T14:27:27+00:00",
- "n_weeks": 14,
- "n_tracked": 232,
+ "generated": "2026-11-23T16:55:31+00:00",
+ "n_weeks": 15,
+ "n_tracked": 251,
  "rows": [
   {
    "object_id": "ZTF26acakche",
@@ -14,6 +14,19 @@
    "tns_then": null,
    "mag": 17.57149,
    "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26abyovks",
+   "week": "2026-10-24",
+   "recorded": "2026-10-24T19:29:28+00:00",
+   "backfill": false,
+   "consensus": "disagree",
+   "alerce_vote": "TDE",
+   "tde_score": 0.033,
+   "tns_then": null,
+   "mag": 19.2194,
+   "tns_now": "SN II",
    "class_now": "SN"
   },
   {
@@ -56,6 +69,45 @@
    "class_now": "SN"
   },
   {
+   "object_id": "ZTF26accwztw",
+   "week": "2026-10-26",
+   "recorded": "2026-10-26T11:51:58+00:00",
+   "backfill": false,
+   "consensus": "insufficient",
+   "alerce_vote": "Bogus",
+   "tde_score": 0.003,
+   "tns_then": null,
+   "mag": 18.8664,
+   "tns_now": "SN IIn",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF18abtxmtl",
+   "week": "2026-11-09",
+   "recorded": "2026-11-09T14:43:30+00:00",
+   "backfill": false,
+   "consensus": "agree",
+   "alerce_vote": "SN",
+   "tde_score": 0.018,
+   "tns_then": null,
+   "mag": 18.6315,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26aceejly",
+   "week": "2026-11-09",
+   "recorded": "2026-11-09T14:43:30+00:00",
+   "backfill": false,
+   "consensus": "insufficient",
+   "alerce_vote": "SN",
+   "tde_score": 0.008,
+   "tns_then": null,
+   "mag": 18.842,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
    "object_id": "ZTF26acbnmzx",
    "week": "2026-11-09",
    "recorded": "2026-11-09T14:43:30+00:00",
@@ -72,17 +124,25 @@
  "summary": {
   "by_consensus": {
    "agree": [
-    3,
+    4,
+    0
+   ],
+   "disagree": [
+    1,
     0
    ],
    "insufficient": [
-    2,
+    4,
     0
    ]
   },
   "by_alerce_vote": {
    "other / none": [
-    5,
+    8,
+    0
+   ],
+   "TDE": [
+    1,
     0
    ]
   },
@@ -92,12 +152,12 @@
     0
    ],
    "< 0.1": [
-    4,
+    8,
     0
    ]
   },
   "classes": {
-   "SN": 5
+   "SN": 9
   }
  }
 }
