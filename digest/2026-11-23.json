@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-23T16:49:06+00:00",
- "created": "2026-11-23T16:50:58+00:00",
+ "generated": "2026-11-23T17:21:52+00:00",
+ "created": "2026-11-23T17:23:50+00:00",
  "backfill": false,
  "nucleuswatch_version": "1.2.0",
  "query": {
@@ -80,7 +80,7 @@
    "first_seen_mjd": 61318.52368059987,
    "first_pass_mjd": 61362.47685190011,
    "sources": "fink:SN candidate; lasair:NT",
-   "age_days": 49.17709340774309,
+   "age_days": 49.19984476533136,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -145,7 +145,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -204,7 +204,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616,
+   "age_days": 2883.7235253652084,
    "flare_onset_mjd": 61307.51995369978,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -263,7 +263,7 @@
    "first_seen_mjd": 61362.47685190011,
    "first_pass_mjd": 61362.522419000044,
    "sources": "fink:SN candidate; lasair:NT",
-   "age_days": 5.223922107506951,
+   "age_days": 5.246673465095228,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -328,7 +328,7 @@
    "first_seen_mjd": 61349.45305560017,
    "first_pass_mjd": 61362.48182869982,
    "sources": "fink:SN candidate; lasair:NT",
-   "age_days": 18.247718407445063,
+   "age_days": 18.27046976503334,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -393,7 +393,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156,
+   "age_days": 3613.7235253652084,
    "flare_onset_mjd": 61351.42195599992,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -441,7 +441,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616,
+   "age_days": 2883.7235253652084,
    "flare_onset_mjd": 61362.5037153,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -501,7 +501,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -560,7 +560,7 @@
    "first_seen_mjd": 61362.55182870012,
    "first_pass_mjd": 61366.553368099965,
    "sources": "fink:SN candidate",
-   "age_days": 5.148945307497343,
+   "age_days": 5.171696665085619,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -631,7 +631,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -690,7 +690,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -749,7 +749,7 @@
    "first_seen_mjd": 61320.5073958002,
    "first_pass_mjd": 61365.53436340019,
    "sources": "fink:SN candidate",
-   "age_days": 47.193378207412024,
+   "age_days": 47.2161295650003,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -820,7 +820,7 @@
    "first_seen_mjd": 61347.295520800166,
    "first_pass_mjd": 61362.378055599984,
    "sources": "fink:SN candidate",
-   "age_days": 20.405253207449277,
+   "age_days": 20.428004565037554,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -891,7 +891,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -950,7 +950,7 @@
    "first_seen_mjd": 61314.52104170015,
    "first_pass_mjd": 61362.48182869982,
    "sources": "fink:SN candidate; lasair:NT",
-   "age_days": 53.17973230746429,
+   "age_days": 53.20248366505257,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -1015,7 +1015,7 @@
    "first_seen_mjd": 61347.48697920004,
    "first_pass_mjd": 61366.4075230998,
    "sources": "fink:SN candidate",
-   "age_days": 20.21379480757605,
+   "age_days": 20.236546165164327,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -1086,7 +1086,7 @@
    "first_seen_mjd": 60287.26724540023,
    "first_pass_mjd": 61362.37958330009,
    "sources": "fink:SLSN candidate",
-   "age_days": 1080.4335286073838,
+   "age_days": 1080.456279964972,
    "flare_onset_mjd": 61303.44402780011,
    "prior_alerts": 0,
    "consensus": "disagree",
@@ -1140,7 +1140,7 @@
    "first_seen_mjd": 61356.461458299775,
    "first_pass_mjd": 61362.5238194,
    "sources": "fink:SN candidate; lasair:NT",
-   "age_days": 11.239315707840433,
+   "age_days": 11.26206706542871,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -1205,7 +1205,7 @@
    "first_seen_mjd": 61347.2991204001,
    "first_pass_mjd": 61362.378055599984,
    "sources": "fink:SN candidate",
-   "age_days": 20.401653607514163,
+   "age_days": 20.42440496510244,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -1276,7 +1276,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158,
+   "age_days": 1422.7235253652084,
    "flare_onset_mjd": 61356.54494210007,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -1336,7 +1336,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -1395,7 +1395,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156,
+   "age_days": 3248.7235253652084,
    "flare_onset_mjd": 61351.146620399784,
    "prior_alerts": 0,
    "consensus": "agree",
@@ -1449,7 +1449,7 @@
    "first_seen_mjd": 61349.40329860011,
    "first_pass_mjd": 61366.262928199954,
    "sources": "fink:Early SN Ia candidate",
-   "age_days": 18.297475407503953,
+   "age_days": 18.32022676509223,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -1509,7 +1509,7 @@
    "first_seen_mjd": 61347.1478587999,
    "first_pass_mjd": 61366.120833300054,
    "sources": "fink:SN candidate",
-   "age_days": 20.55291520771425,
+   "age_days": 20.575666565302527,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -1580,7 +1580,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -1640,7 +1640,7 @@
    "first_seen_mjd": 61350.260532400105,
    "first_pass_mjd": 61362.22114579985,
    "sources": "fink:SN candidate",
-   "age_days": 17.44024160750996,
+   "age_days": 17.462992965098238,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -1711,7 +1711,7 @@
    "first_seen_mjd": 61362.225868099835,
    "first_pass_mjd": 61366.27048610011,
    "sources": "fink:SN candidate",
-   "age_days": 5.4749059077803395,
+   "age_days": 5.497657265368616,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -1782,7 +1782,7 @@
    "first_seen_mjd": 61366.23024309985,
    "first_pass_mjd": 61366.270960600115,
    "sources": "fink:SN candidate",
-   "age_days": 1.470530907761713,
+   "age_days": 1.4932822653499898,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -1853,7 +1853,7 @@
    "first_seen_mjd": 61316.41890050005,
    "first_pass_mjd": 61362.373981500044,
    "sources": "fink:SN candidate",
-   "age_days": 51.28187350756343,
+   "age_days": 51.30462486515171,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -1930,7 +1930,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -1995,7 +1995,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -2054,7 +2054,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -2112,7 +2112,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -2170,7 +2170,7 @@
    "first_seen_mjd": 61354.43293979997,
    "first_pass_mjd": 61362.50512730004,
    "sources": "fink:SN candidate",
-   "age_days": 13.267834207646956,
+   "age_days": 13.290585565235233,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -2230,7 +2230,7 @@
    "first_seen_mjd": 61347.24658560008,
    "first_pass_mjd": 61362.23150460003,
    "sources": "fink:SN candidate",
-   "age_days": 20.454188407537004,
+   "age_days": 20.47693976512528,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -2301,7 +2301,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -2359,7 +2359,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156,
+   "age_days": 3248.7235253652084,
    "flare_onset_mjd": 61341.310347199906,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -2418,7 +2418,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -2483,7 +2483,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 1057.7007740076158,
+   "age_days": 1057.7235253652084,
    "flare_onset_mjd": 61347.53744209977,
    "prior_alerts": 0,
    "consensus": "agree",
@@ -2548,7 +2548,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156,
+   "age_days": 3248.7235253652084,
    "flare_onset_mjd": 61223.44446759997,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -2607,7 +2607,7 @@
    "first_seen_mjd": 58773.26379630016,
    "first_pass_mjd": 61366.10564809991,
    "sources": "fink:(TNS) AGN; lasair:NT",
-   "age_days": 2594.4369777074535,
+   "age_days": 2594.4597290650418,
    "flare_onset_mjd": 61214.43402779987,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -2666,7 +2666,7 @@
    "first_seen_mjd": 61352.26673609996,
    "first_pass_mjd": 61362.23347220011,
    "sources": "fink:SN candidate",
-   "age_days": 15.434037907652964,
+   "age_days": 15.456789265241241,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -2726,7 +2726,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -2785,7 +2785,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616,
+   "age_days": 2518.7235253652084,
    "flare_onset_mjd": 61280.4970602002,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -2844,7 +2844,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -2903,7 +2903,7 @@
    "first_seen_mjd": 61297.31478009978,
    "first_pass_mjd": 61362.20776619995,
    "sources": "fink:Ambiguous; fink:SN candidate",
-   "age_days": 70.38599390783202,
+   "age_days": 70.4087452654203,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -2974,7 +2974,7 @@
    "first_seen_mjd": 61314.52379629994,
    "first_pass_mjd": 61365.52725689998,
    "sources": "fink:SN candidate",
-   "age_days": 53.176977707677,
+   "age_days": 53.199729065265274,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -3051,7 +3051,7 @@
    "first_seen_mjd": 61356.54657409992,
    "first_pass_mjd": 61366.54995370004,
    "sources": "fink:SN candidate; lasair:NT",
-   "age_days": 11.15419990769442,
+   "age_days": 11.176951265282696,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3116,7 +3116,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616,
+   "age_days": 2883.7235253652084,
    "flare_onset_mjd": 61201.45891200006,
    "prior_alerts": 0,
    "consensus": "agree",
@@ -3170,7 +3170,7 @@
    "first_seen_mjd": 61331.341261600144,
    "first_pass_mjd": 61366.2937384001,
    "sources": "fink:SLSN candidate; fink:SN candidate",
-   "age_days": 36.3595124074709,
+   "age_days": 36.38226376505918,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -3241,7 +3241,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3306,7 +3306,7 @@
    "first_seen_mjd": 61327.327719899826,
    "first_pass_mjd": 61366.29478010023,
    "sources": "fink:Ambiguous",
-   "age_days": 40.37305410778936,
+   "age_days": 40.395805465377634,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3360,7 +3360,7 @@
    "first_seen_mjd": 61332.30178239988,
    "first_pass_mjd": 61362.208796299994,
    "sources": "fink:Ambiguous",
-   "age_days": 35.39899160773348,
+   "age_days": 35.421742965321755,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3425,7 +3425,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156,
+   "age_days": 3248.7235253652084,
    "flare_onset_mjd": 61010.550196799915,
    "prior_alerts": 0,
    "consensus": "insufficient",
@@ -3484,7 +3484,7 @@
    "first_seen_mjd": 61330.18000000017,
    "first_pass_mjd": 61366.153553199954,
    "sources": "fink:SN candidate",
-   "age_days": 37.52077400744747,
+   "age_days": 37.54352536503575,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "disagree",
@@ -3555,7 +3555,7 @@
    "first_seen_mjd": 61308.51792819984,
    "first_pass_mjd": 61365.5300925998,
    "sources": "fink:SN candidate",
-   "age_days": 59.18284580777254,
+   "age_days": 59.205597165360814,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3626,7 +3626,7 @@
    "first_seen_mjd": null,
    "first_pass_mjd": null,
    "sources": "lasair:NT",
-   "age_days": 326.70077400761573,
+   "age_days": 326.72352536520833,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "insufficient",
@@ -3685,7 +3685,7 @@
    "first_seen_mjd": 61331.121388900094,
    "first_pass_mjd": 61366.12035880005,
    "sources": "fink:SN candidate",
-   "age_days": 36.579385107521375,
+   "age_days": 36.60213646510965,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3756,7 +3756,7 @@
    "first_seen_mjd": 61338.51884259982,
    "first_pass_mjd": 61365.53483799985,
    "sources": "fink:Ambiguous",
-   "age_days": 29.181931407794764,
+   "age_days": 29.20468276538304,
    "flare_onset_mjd": null,
    "prior_alerts": null,
    "consensus": "agree",
@@ -3816,7 +3816,7 @@
    "band": "r",
    "mjd": 61366.383888899814,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18achfgqj",
@@ -3826,7 +3826,7 @@
    "band": "r",
    "mjd": 61366.18319439981,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF17aacanek",
@@ -3836,7 +3836,7 @@
    "band": "r",
    "mjd": 61365.53388890019,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156
+   "age_days": 3613.7235253652084
   },
   {
    "object_id": "ZTF17aaapffi",
@@ -3846,7 +3846,7 @@
    "band": "r",
    "mjd": 61362.47884259978,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156
+   "age_days": 3613.7235253652084
   },
   {
    "object_id": "ZTF18acdzeqi",
@@ -3856,7 +3856,7 @@
    "band": "r",
    "mjd": 61366.25363430008,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aabwrcs",
@@ -3866,7 +3866,7 @@
    "band": "g",
    "mjd": 61362.47355319979,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aaetoef",
@@ -3876,7 +3876,7 @@
    "band": "r",
    "mjd": 61366.19178240001,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abolvsx",
@@ -3886,7 +3886,7 @@
    "band": "g",
    "mjd": 61366.123205999844,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aadlkzn",
@@ -3896,7 +3896,7 @@
    "band": "r",
    "mjd": 61362.42155090021,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18accepsl",
@@ -3906,7 +3906,7 @@
    "band": "r",
    "mjd": 61367.118773099966,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adbcomv",
@@ -3916,7 +3916,7 @@
    "band": "g",
    "mjd": 61366.33618059987,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aadkjmo",
@@ -3926,7 +3926,7 @@
    "band": "r",
    "mjd": 61366.34513889998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abreeqx",
@@ -3936,7 +3936,7 @@
    "band": "r",
    "mjd": 61362.22398150014,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abyzmci",
@@ -3946,7 +3946,7 @@
    "band": "r",
    "mjd": 61366.14880790003,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abtsuqv",
@@ -3956,7 +3956,7 @@
    "band": "r",
    "mjd": 61367.17137729982,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20abmyypd",
@@ -3966,7 +3966,7 @@
    "band": "r",
    "mjd": 61367.145740699954,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18abvpnnb",
@@ -3976,7 +3976,7 @@
    "band": "g",
    "mjd": 61366.18319439981,
    "sources": "fink:(TNS) AGN; lasair:NT",
-   "age_days": 3266.6133550076265
+   "age_days": 3266.636106365215
   },
   {
    "object_id": "ZTF18abtvinn",
@@ -3986,7 +3986,7 @@
    "band": "g",
    "mjd": 61367.091851899866,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acctgtf",
@@ -3996,7 +3996,7 @@
    "band": "r",
    "mjd": 61366.329976900015,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adkbtan",
@@ -4006,7 +4006,7 @@
    "band": "g",
    "mjd": 61366.53900460014,
    "sources": "fink:(TNS) AGN",
-   "age_days": 3104.524535607685
+   "age_days": 3104.547286965273
   },
   {
    "object_id": "ZTF19aakpttp",
@@ -4016,7 +4016,7 @@
    "band": "r",
    "mjd": 61366.377743099816,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF17aacnyjx",
@@ -4026,7 +4026,7 @@
    "band": "g",
    "mjd": 61367.16805560002,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156
+   "age_days": 3613.7235253652084
   },
   {
    "object_id": "ZTF20aazyuih",
@@ -4036,7 +4036,7 @@
    "band": "r",
    "mjd": 61366.56200229982,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19abkfppz",
@@ -4046,7 +4046,7 @@
    "band": "g",
    "mjd": 61366.31517359987,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF20acvjagm",
@@ -4056,7 +4056,7 @@
    "band": "r",
    "mjd": 61366.370532399975,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19abbxrud",
@@ -4066,7 +4066,7 @@
    "band": "r",
    "mjd": 61367.10596060008,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF17aaclzao",
@@ -4076,7 +4076,7 @@
    "band": "g",
    "mjd": 61366.318460599985,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156
+   "age_days": 3613.7235253652084
   },
   {
    "object_id": "ZTF18absgmhg",
@@ -4086,7 +4086,7 @@
    "band": "r",
    "mjd": 61367.14385419991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aavprpp",
@@ -4096,7 +4096,7 @@
    "band": "r",
    "mjd": 61367.11973380018,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abomlbu",
@@ -4106,7 +4106,7 @@
    "band": "g",
    "mjd": 61366.16807870008,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20aanlygx",
@@ -4116,7 +4116,7 @@
    "band": "r",
    "mjd": 61366.27148150001,
    "sources": "fink:(TNS) AGN",
-   "age_days": 2637.22263740762
+   "age_days": 2637.245388765208
   },
   {
    "object_id": "ZTF18abqsahz",
@@ -4126,7 +4126,7 @@
    "band": "r",
    "mjd": 61362.22255790001,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22aaqccka",
@@ -4136,7 +4136,7 @@
    "band": "g",
    "mjd": 61366.1869907002,
    "sources": "fink:(TNS) AGN; lasair:NT",
-   "age_days": 2594.435565707412
+   "age_days": 2594.4583170650003
   },
   {
    "object_id": "ZTF18aczonqb",
@@ -4146,7 +4146,7 @@
    "band": "g",
    "mjd": 61366.18792819977,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aawwbqm",
@@ -4156,7 +4156,7 @@
    "band": "r",
    "mjd": 61366.38576389989,
    "sources": "fink:(TNS) AGN",
-   "age_days": 3104.524535607685
+   "age_days": 3104.547286965273
   },
   {
    "object_id": "ZTF18acsvwzc",
@@ -4166,7 +4166,7 @@
    "band": "g",
    "mjd": 61367.145740699954,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abcegcy",
@@ -4176,7 +4176,7 @@
    "band": "g",
    "mjd": 61366.14787039999,
    "sources": "fink:(TNS) AGN",
-   "age_days": 2910.594963807751
+   "age_days": 2910.617715165339
   },
   {
    "object_id": "ZTF18abtxkaf",
@@ -4186,7 +4186,7 @@
    "band": "g",
    "mjd": 61367.12673609983,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aceyscr",
@@ -4196,7 +4196,7 @@
    "band": "g",
    "mjd": 61366.36346059991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abslbyb",
@@ -4206,7 +4206,7 @@
    "band": "r",
    "mjd": 61367.167118099984,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adbzcbc",
@@ -4216,7 +4216,7 @@
    "band": "r",
    "mjd": 61366.54899309995,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abuanlw",
@@ -4226,7 +4226,7 @@
    "band": "r",
    "mjd": 61366.265775499865,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abuamgo",
@@ -4236,7 +4236,7 @@
    "band": "r",
    "mjd": 61367.256562499795,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18achhdjq",
@@ -4246,7 +4246,7 @@
    "band": "r",
    "mjd": 61367.15108799981,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acvwgqy",
@@ -4256,7 +4256,7 @@
    "band": "g",
    "mjd": 61366.38435189985,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF24abwutxy",
@@ -4266,7 +4266,7 @@
    "band": "r",
    "mjd": 61366.10850689979,
    "sources": "lasair:NT",
-   "age_days": 1057.7007740076158
+   "age_days": 1057.7235253652084
   },
   {
    "object_id": "ZTF18aaeroao",
@@ -4276,7 +4276,7 @@
    "band": "r",
    "mjd": 61366.36959489994,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abufbsq",
@@ -4286,7 +4286,7 @@
    "band": "g",
    "mjd": 61367.19291670015,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abceihx",
@@ -4296,7 +4296,7 @@
    "band": "r",
    "mjd": 61367.12767359987,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abvlpcg",
@@ -4306,7 +4306,7 @@
    "band": "g",
    "mjd": 61367.16759259999,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acuavan",
@@ -4316,7 +4316,7 @@
    "band": "r",
    "mjd": 61366.270960600115,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abjpehh",
@@ -4326,7 +4326,7 @@
    "band": "r",
    "mjd": 61367.12673609983,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF20abmsqbm",
@@ -4336,7 +4336,7 @@
    "band": "r",
    "mjd": 61366.18792819977,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aakeiov",
@@ -4346,7 +4346,7 @@
    "band": "r",
    "mjd": 61366.55042820005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aaippyv",
@@ -4356,7 +4356,7 @@
    "band": "r",
    "mjd": 61365.5239467998,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18actadei",
@@ -4366,7 +4366,7 @@
    "band": "r",
    "mjd": 61366.33759259991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acxhoij",
@@ -4376,7 +4376,7 @@
    "band": "g",
    "mjd": 61367.16759259999,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aaudams",
@@ -4386,7 +4386,7 @@
    "band": "g",
    "mjd": 61367.14149310021,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abiqifg",
@@ -4396,7 +4396,7 @@
    "band": "r",
    "mjd": 61367.127199099865,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF22abusjei",
@@ -4406,7 +4406,7 @@
    "band": "r",
    "mjd": 61362.22114579985,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18aagkntw",
@@ -4416,7 +4416,7 @@
    "band": "r",
    "mjd": 61366.370532399975,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abufgdj",
@@ -4426,7 +4426,7 @@
    "band": "r",
    "mjd": 61362.20635419991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aaiqmgl",
@@ -4436,7 +4436,7 @@
    "band": "r",
    "mjd": 61366.37100689998,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18adolaxz",
@@ -4446,7 +4446,7 @@
    "band": "r",
    "mjd": 61367.14825229999,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18accpmwn",
@@ -4456,7 +4456,7 @@
    "band": "g",
    "mjd": 61367.14149310021,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aawlgne",
@@ -4466,7 +4466,7 @@
    "band": "r",
    "mjd": 61366.12945599994,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abfvefc",
@@ -4476,7 +4476,7 @@
    "band": "r",
    "mjd": 61366.19615740003,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aaeycah",
@@ -4486,7 +4486,7 @@
    "band": "r",
    "mjd": 61362.47542819986,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abwkiyp",
@@ -4496,7 +4496,7 @@
    "band": "r",
    "mjd": 61367.18662039982,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF21acnwaqk",
@@ -4506,7 +4506,7 @@
    "band": "r",
    "mjd": 61366.39603010006,
    "sources": "fink:(TNS) AGN; lasair:NT",
-   "age_days": 2780.5117346077677
+   "age_days": 2780.534485965356
   },
   {
    "object_id": "ZTF19abpfnyu",
@@ -4516,7 +4516,7 @@
    "band": "g",
    "mjd": 61366.25363430008,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19acidatw",
@@ -4526,7 +4526,7 @@
    "band": "r",
    "mjd": 61366.33759259991,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abcegbv",
@@ -4536,7 +4536,7 @@
    "band": "g",
    "mjd": 61366.14787039999,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abtgrog",
@@ -4546,7 +4546,7 @@
    "band": "g",
    "mjd": 61367.16664349986,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adasxhd",
@@ -4556,7 +4556,7 @@
    "band": "g",
    "mjd": 61366.293263900094,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22abasese",
@@ -4566,7 +4566,7 @@
    "band": "r",
    "mjd": 61366.33159720013,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18acrukfi",
@@ -4576,7 +4576,7 @@
    "band": "r",
    "mjd": 61366.39908559993,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acejejm",
@@ -4586,7 +4586,7 @@
    "band": "r",
    "mjd": 61366.318460599985,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acalfiy",
@@ -4596,7 +4596,7 @@
    "band": "g",
    "mjd": 61366.25363430008,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aczxcez",
@@ -4606,7 +4606,7 @@
    "band": "r",
    "mjd": 61362.385266200174,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abvcgfw",
@@ -4616,7 +4616,7 @@
    "band": "r",
    "mjd": 61367.12068289984,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abuyhea",
@@ -4626,7 +4626,7 @@
    "band": "r",
    "mjd": 61366.405219899956,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18ablqgyz",
@@ -4636,7 +4636,7 @@
    "band": "r",
    "mjd": 61366.558379599825,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acidajm",
@@ -4646,7 +4646,7 @@
    "band": "g",
    "mjd": 61366.2483680998,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18acessji",
@@ -4656,7 +4656,7 @@
    "band": "g",
    "mjd": 61366.15685189981,
    "sources": "fink:(TNS) AGN",
-   "age_days": 3120.205970807605
+   "age_days": 3120.228722165193
   },
   {
    "object_id": "ZTF18aaeynun",
@@ -4666,7 +4666,7 @@
    "band": "g",
    "mjd": 61366.40427079983,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acqtmmx",
@@ -4676,7 +4676,7 @@
    "band": "g",
    "mjd": 61362.43951389985,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18abqwyml",
@@ -4686,7 +4686,7 @@
    "band": "r",
    "mjd": 61367.12964119995,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adkbtie",
@@ -4696,7 +4696,7 @@
    "band": "r",
    "mjd": 61366.38623839989,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19adcydnu",
@@ -4706,7 +4706,7 @@
    "band": "g",
    "mjd": 61367.14149310021,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aawwhzy",
@@ -4716,7 +4716,7 @@
    "band": "r",
    "mjd": 61365.52915510023,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aceihyl",
@@ -4726,7 +4726,7 @@
    "band": "r",
    "mjd": 61366.12177080009,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20aabqhfb",
@@ -4736,7 +4736,7 @@
    "band": "r",
    "mjd": 61362.556261599995,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18abxnben",
@@ -4746,7 +4746,7 @@
    "band": "g",
    "mjd": 61367.16664349986,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acpdqwg",
@@ -4756,7 +4756,7 @@
    "band": "r",
    "mjd": 61366.262928199954,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abuomnw",
@@ -4766,7 +4766,7 @@
    "band": "r",
    "mjd": 61366.14028939977,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aabsygo",
@@ -4776,7 +4776,7 @@
    "band": "r",
    "mjd": 61362.47685190011,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aaefyks",
@@ -4786,7 +4786,7 @@
    "band": "r",
    "mjd": 61366.377743099816,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19adlxcwn",
@@ -4796,7 +4796,7 @@
    "band": "r",
    "mjd": 61366.39084490016,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abpgtid",
@@ -4806,7 +4806,7 @@
    "band": "r",
    "mjd": 61362.20938660018,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF23aabavla",
@@ -4816,7 +4816,7 @@
    "band": "r",
    "mjd": 61366.36204859987,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158
+   "age_days": 1422.7235253652084
   },
   {
    "object_id": "ZTF19abqyqel",
@@ -4826,7 +4826,7 @@
    "band": "r",
    "mjd": 61366.270960600115,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF22abxzvrs",
@@ -4836,7 +4836,7 @@
    "band": "g",
    "mjd": 61367.18567130016,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18acakxfh",
@@ -4846,7 +4846,7 @@
    "band": "g",
    "mjd": 61366.332071799785,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abuwxii",
@@ -4856,7 +4856,7 @@
    "band": "g",
    "mjd": 61362.22445600014,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abuftjy",
@@ -4866,7 +4866,7 @@
    "band": "r",
    "mjd": 61367.12068289984,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF17aaaezjc",
@@ -4876,7 +4876,7 @@
    "band": "g",
    "mjd": 61366.25268519996,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156
+   "age_days": 3613.7235253652084
   },
   {
    "object_id": "ZTF19aajyqqu",
@@ -4886,7 +4886,7 @@
    "band": "r",
    "mjd": 61366.38341439981,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abrbgvm",
@@ -4896,7 +4896,7 @@
    "band": "r",
    "mjd": 61366.318460599985,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aayvozf",
@@ -4906,7 +4906,7 @@
    "band": "g",
    "mjd": 61367.10596060008,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19adgssfp",
@@ -4916,7 +4916,7 @@
    "band": "g",
    "mjd": 61366.39908559993,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abqwixr",
@@ -4926,7 +4926,7 @@
    "band": "r",
    "mjd": 61366.27001160011,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF23aaxufzm",
@@ -4936,7 +4936,7 @@
    "band": "r",
    "mjd": 61366.33853009995,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158
+   "age_days": 1422.7235253652084
   },
   {
    "object_id": "ZTF23aaykpej",
@@ -4946,7 +4946,7 @@
    "band": "r",
    "mjd": 61366.19130790001,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158
+   "age_days": 1422.7235253652084
   },
   {
    "object_id": "ZTF18acanoky",
@@ -4956,7 +4956,7 @@
    "band": "r",
    "mjd": 61366.27251160005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF21aclovhd",
@@ -4966,7 +4966,7 @@
    "band": "r",
    "mjd": 61366.25363430008,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF18aceeoip",
@@ -4976,7 +4976,7 @@
    "band": "g",
    "mjd": 61366.405219899956,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18ackhbdy",
@@ -4986,7 +4986,7 @@
    "band": "r",
    "mjd": 61366.14358799998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acbxrke",
@@ -4996,7 +4996,7 @@
    "band": "g",
    "mjd": 61367.167118099984,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aabvpeg",
@@ -5006,7 +5006,7 @@
    "band": "r",
    "mjd": 61366.36864579981,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20aabynpv",
@@ -5016,7 +5016,7 @@
    "band": "r",
    "mjd": 61362.507013900205,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18acekvbw",
@@ -5026,7 +5026,7 @@
    "band": "r",
    "mjd": 61366.25315969996,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abrbgjw",
@@ -5036,7 +5036,7 @@
    "band": "r",
    "mjd": 61366.318460599985,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18actagcl",
@@ -5046,7 +5046,7 @@
    "band": "g",
    "mjd": 61366.25315969996,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aacbuof",
@@ -5056,7 +5056,7 @@
    "band": "r",
    "mjd": 61362.54878470022,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acxhnxa",
@@ -5066,7 +5066,7 @@
    "band": "r",
    "mjd": 61366.196631900035,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19adjdmgf",
@@ -5076,7 +5076,7 @@
    "band": "r",
    "mjd": 61367.144791699946,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF22abklamk",
@@ -5086,7 +5086,7 @@
    "band": "g",
    "mjd": 61366.21557869995,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18acrwofb",
@@ -5096,7 +5096,7 @@
    "band": "r",
    "mjd": 61366.33994209999,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abvgkcg",
@@ -5106,7 +5106,7 @@
    "band": "r",
    "mjd": 61366.38200230012,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abqzpru",
@@ -5116,7 +5116,7 @@
    "band": "r",
    "mjd": 61366.318935200106,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acvghwj",
@@ -5126,7 +5126,7 @@
    "band": "r",
    "mjd": 61367.14825229999,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF20achxkah",
@@ -5136,7 +5136,7 @@
    "band": "g",
    "mjd": 61367.10596060008,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aagdopl",
@@ -5146,7 +5146,7 @@
    "band": "r",
    "mjd": 61366.38717589993,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abpfnzk",
@@ -5156,7 +5156,7 @@
    "band": "g",
    "mjd": 61366.25363430008,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abdkaon",
@@ -5166,7 +5166,7 @@
    "band": "g",
    "mjd": 61366.14739579987,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aaufqeh",
@@ -5176,7 +5176,7 @@
    "band": "r",
    "mjd": 61366.40798609983,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abjmnlw",
@@ -5186,7 +5186,7 @@
    "band": "g",
    "mjd": 61367.14620369999,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aazlpyl",
@@ -5196,7 +5196,7 @@
    "band": "r",
    "mjd": 61366.12709489977,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abvdlzi",
@@ -5206,7 +5206,7 @@
    "band": "r",
    "mjd": 61367.14682869986,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abjgazt",
@@ -5216,7 +5216,7 @@
    "band": "g",
    "mjd": 61366.252210599836,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abdyntb",
@@ -5226,7 +5226,7 @@
    "band": "g",
    "mjd": 61366.15401619999,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF20acygbyw",
@@ -5236,7 +5236,7 @@
    "band": "r",
    "mjd": 61366.397638900205,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF22aaxbavm",
@@ -5246,7 +5246,7 @@
    "band": "r",
    "mjd": 61366.352256900165,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18acbxrwy",
@@ -5256,7 +5256,7 @@
    "band": "r",
    "mjd": 61366.31940970011,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adamyqb",
@@ -5266,7 +5266,7 @@
    "band": "r",
    "mjd": 61362.43741900008,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acuspbi",
@@ -5276,7 +5276,7 @@
    "band": "r",
    "mjd": 61366.39084490016,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abkhpwo",
@@ -5286,7 +5286,7 @@
    "band": "r",
    "mjd": 61366.3527199002,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18acrexje",
@@ -5296,7 +5296,7 @@
    "band": "r",
    "mjd": 61366.27251160005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abgfnnb",
@@ -5306,7 +5306,7 @@
    "band": "g",
    "mjd": 61367.14730319986,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF24absgfqf",
@@ -5316,7 +5316,7 @@
    "band": "r",
    "mjd": 61362.22255790001,
    "sources": "lasair:NT",
-   "age_days": 1057.7007740076158
+   "age_days": 1057.7235253652084
   },
   {
    "object_id": "ZTF20aadvpld",
@@ -5326,7 +5326,7 @@
    "band": "r",
    "mjd": 61366.39555560006,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19aaweqnm",
@@ -5336,7 +5336,7 @@
    "band": "g",
    "mjd": 61366.15543980012,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF21abjjyoy",
@@ -5346,7 +5346,7 @@
    "band": "g",
    "mjd": 61366.14787039999,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF19aboriio",
@@ -5356,7 +5356,7 @@
    "band": "g",
    "mjd": 61362.223495400045,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18acdvqrq",
@@ -5366,7 +5366,7 @@
    "band": "r",
    "mjd": 61366.3941434999,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aazlooc",
@@ -5376,7 +5376,7 @@
    "band": "r",
    "mjd": 61367.12114580022,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abdlaqw",
@@ -5386,7 +5386,7 @@
    "band": "r",
    "mjd": 61362.23197920015,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aapubll",
@@ -5396,7 +5396,7 @@
    "band": "r",
    "mjd": 61366.53618060006,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aabvizu",
@@ -5406,7 +5406,7 @@
    "band": "r",
    "mjd": 61365.52631939994,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abegxiq",
@@ -5416,7 +5416,7 @@
    "band": "r",
    "mjd": 61366.16854170011,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abtljvq",
@@ -5426,7 +5426,7 @@
    "band": "g",
    "mjd": 61366.18651620019,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20ablxste",
@@ -5436,7 +5436,7 @@
    "band": "r",
    "mjd": 61366.19178240001,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18acrnhtg",
@@ -5446,7 +5446,7 @@
    "band": "r",
    "mjd": 61362.55381939979,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22aasdksz",
@@ -5456,7 +5456,7 @@
    "band": "r",
    "mjd": 61366.101331000216,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF20aapqimh",
@@ -5466,7 +5466,7 @@
    "band": "r",
    "mjd": 61366.33159720013,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18abxrpqf",
@@ -5476,7 +5476,7 @@
    "band": "g",
    "mjd": 61362.23104170011,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abrmlfh",
@@ -5486,7 +5486,7 @@
    "band": "r",
    "mjd": 61366.12709489977,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF21acpuopd",
@@ -5496,7 +5496,7 @@
    "band": "r",
    "mjd": 61367.170902799815,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF18actlldf",
@@ -5506,7 +5506,7 @@
    "band": "r",
    "mjd": 61362.50229169987,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22aavuqgd",
@@ -5516,7 +5516,7 @@
    "band": "g",
    "mjd": 61366.16949070012,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF21abqqbhl",
@@ -5526,7 +5526,7 @@
    "band": "g",
    "mjd": 61362.20635419991,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF18acnaiuq",
@@ -5536,7 +5536,7 @@
    "band": "g",
    "mjd": 61366.2488425998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abxrsjb",
@@ -5546,7 +5546,7 @@
    "band": "r",
    "mjd": 61367.16759259999,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acjqnbr",
@@ -5556,7 +5556,7 @@
    "band": "g",
    "mjd": 61366.25363430008,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abskvkh",
@@ -5566,7 +5566,7 @@
    "band": "r",
    "mjd": 61367.14871530002,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20abubztz",
@@ -5576,7 +5576,7 @@
    "band": "g",
    "mjd": 61367.149664400145,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19aadkcjf",
@@ -5586,7 +5586,7 @@
    "band": "g",
    "mjd": 61366.39813659992,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18acevncg",
@@ -5596,7 +5596,7 @@
    "band": "r",
    "mjd": 61366.10471059987,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aauupte",
@@ -5606,7 +5606,7 @@
    "band": "r",
    "mjd": 61366.54995370004,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aafagim",
@@ -5616,7 +5616,7 @@
    "band": "r",
    "mjd": 61362.50465280004,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abupsrv",
@@ -5626,7 +5626,7 @@
    "band": "g",
    "mjd": 61366.26906249998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22abcdrab",
@@ -5636,7 +5636,7 @@
    "band": "r",
    "mjd": 61366.14263889985,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18abuffsu",
@@ -5646,7 +5646,7 @@
    "band": "g",
    "mjd": 61362.20682869991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acuefxg",
@@ -5656,7 +5656,7 @@
    "band": "g",
    "mjd": 61366.54416669998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aahpisp",
@@ -5666,7 +5666,7 @@
    "band": "r",
    "mjd": 61366.54416669998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abytycl",
@@ -5676,7 +5676,7 @@
    "band": "r",
    "mjd": 61366.33475690009,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abtmtit",
@@ -5686,7 +5686,7 @@
    "band": "r",
    "mjd": 61366.230752300005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acdzecs",
@@ -5696,7 +5696,7 @@
    "band": "r",
    "mjd": 61366.33475690009,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19aakpqij",
@@ -5706,7 +5706,7 @@
    "band": "r",
    "mjd": 61362.407835599966,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF20adabyqq",
@@ -5716,7 +5716,7 @@
    "band": "r",
    "mjd": 61367.149664400145,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aalmtum",
@@ -5726,7 +5726,7 @@
    "band": "r",
    "mjd": 61366.39320599986,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF21aalxxzn",
@@ -5736,7 +5736,7 @@
    "band": "r",
    "mjd": 61362.55277779978,
    "sources": "fink:(TNS) AGN",
-   "age_days": 2786.428007807721
+   "age_days": 2786.450759165309
   },
   {
    "object_id": "ZTF19acbycoq",
@@ -5746,7 +5746,7 @@
    "band": "g",
    "mjd": 61366.148333299905,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abtjmns",
@@ -5756,7 +5756,7 @@
    "band": "r",
    "mjd": 61367.11782409996,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aabtsqv",
@@ -5766,7 +5766,7 @@
    "band": "r",
    "mjd": 61362.54567130003,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abvlohy",
@@ -5776,7 +5776,7 @@
    "band": "g",
    "mjd": 61366.167604200076,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22abtcuzq",
@@ -5786,7 +5786,7 @@
    "band": "r",
    "mjd": 61365.52442129981,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF18abxetfg",
@@ -5796,7 +5796,7 @@
    "band": "g",
    "mjd": 61366.16807870008,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20aahideg",
@@ -5806,7 +5806,7 @@
    "band": "g",
    "mjd": 61366.270960600115,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19aatvlzr",
@@ -5816,7 +5816,7 @@
    "band": "g",
    "mjd": 61367.141018500086,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abupgzw",
@@ -5826,7 +5826,7 @@
    "band": "g",
    "mjd": 61362.22162039997,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acxooqk",
@@ -5836,7 +5836,7 @@
    "band": "r",
    "mjd": 61362.40831020009,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF25aadogqo",
@@ -5846,7 +5846,7 @@
    "band": "g",
    "mjd": 61366.39461810002,
    "sources": "lasair:NT",
-   "age_days": 691.7007740076157
+   "age_days": 691.7235253652084
   },
   {
    "object_id": "ZTF18abtyqfi",
@@ -5856,7 +5856,7 @@
    "band": "g",
    "mjd": 61366.16901620012,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acdzehd",
@@ -5866,7 +5866,7 @@
    "band": "g",
    "mjd": 61366.18842589995,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acwvqvc",
@@ -5876,7 +5876,7 @@
    "band": "g",
    "mjd": 61366.405219899956,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abwbqga",
@@ -5886,7 +5886,7 @@
    "band": "r",
    "mjd": 61366.268124999944,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acchule",
@@ -5896,7 +5896,7 @@
    "band": "r",
    "mjd": 61366.33523150021,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aafkseq",
@@ -5906,7 +5906,7 @@
    "band": "r",
    "mjd": 61365.530567099806,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acbxjaa",
@@ -5916,7 +5916,7 @@
    "band": "r",
    "mjd": 61366.105185199995,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18actadvo",
@@ -5926,7 +5926,7 @@
    "band": "r",
    "mjd": 61366.26765049994,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abirsns",
@@ -5936,7 +5936,7 @@
    "band": "r",
    "mjd": 61362.20635419991,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aceirmv",
@@ -5946,7 +5946,7 @@
    "band": "r",
    "mjd": 61366.185578700155,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acirhrj",
@@ -5956,7 +5956,7 @@
    "band": "r",
    "mjd": 61366.33523150021,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18acrhelz",
@@ -5966,7 +5966,7 @@
    "band": "r",
    "mjd": 61366.55042820005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acvcgor",
@@ -5976,7 +5976,7 @@
    "band": "r",
    "mjd": 61362.23150460003,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aabtxvd",
@@ -5986,7 +5986,7 @@
    "band": "r",
    "mjd": 61366.36204859987,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18absqhci",
@@ -5996,7 +5996,7 @@
    "band": "g",
    "mjd": 61366.16807870008,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acdtstn",
@@ -6006,7 +6006,7 @@
    "band": "r",
    "mjd": 61366.38435189985,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19acbolha",
@@ -6016,7 +6016,7 @@
    "band": "r",
    "mjd": 61366.40427079983,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abfqhec",
@@ -6026,7 +6026,7 @@
    "band": "r",
    "mjd": 61367.167118099984,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18acuserk",
@@ -6036,7 +6036,7 @@
    "band": "r",
    "mjd": 61365.5239467998,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF17aaapufz",
@@ -6046,7 +6046,7 @@
    "band": "r",
    "mjd": 61366.54644680023,
    "sources": "lasair:NT",
-   "age_days": 3613.7007740076156
+   "age_days": 3613.7235253652084
   },
   {
    "object_id": "ZTF18acdvrby",
@@ -6056,7 +6056,7 @@
    "band": "g",
    "mjd": 61365.52584489994,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abwckas",
@@ -6066,7 +6066,7 @@
    "band": "r",
    "mjd": 61365.531990699936,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acglgvt",
@@ -6076,7 +6076,7 @@
    "band": "r",
    "mjd": 61362.20776619995,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aafvdbe",
@@ -6086,7 +6086,7 @@
    "band": "r",
    "mjd": 61362.429861099925,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aaiprwg",
@@ -6096,7 +6096,7 @@
    "band": "g",
    "mjd": 61365.52442129981,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abtxynh",
@@ -6106,7 +6106,7 @@
    "band": "g",
    "mjd": 61366.18319439981,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abbxuiv",
@@ -6116,7 +6116,7 @@
    "band": "r",
    "mjd": 61366.122233800124,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19abjgbet",
@@ -6126,7 +6126,7 @@
    "band": "g",
    "mjd": 61366.252210599836,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18abspzcb",
@@ -6136,7 +6136,7 @@
    "band": "r",
    "mjd": 61362.20682869991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abvgiug",
@@ -6146,7 +6146,7 @@
    "band": "r",
    "mjd": 61366.38717589993,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF23aapmwer",
@@ -6156,7 +6156,7 @@
    "band": "r",
    "mjd": 61367.149189800024,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158
+   "age_days": 1422.7235253652084
   },
   {
    "object_id": "ZTF19aaxbzza",
@@ -6166,7 +6166,7 @@
    "band": "r",
    "mjd": 61367.142442100216,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF20aakykcy",
@@ -6176,7 +6176,7 @@
    "band": "r",
    "mjd": 61366.40798609983,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aagpybq",
@@ -6186,7 +6186,7 @@
    "band": "r",
    "mjd": 61366.38200230012,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acrxiod",
@@ -6196,7 +6196,7 @@
    "band": "r",
    "mjd": 61362.477939799894,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19abujsxr",
@@ -6206,7 +6206,7 @@
    "band": "r",
    "mjd": 61362.208796299994,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF19adcbzqs",
@@ -6216,7 +6216,7 @@
    "band": "r",
    "mjd": 61362.5243286998,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF20abbraus",
@@ -6226,7 +6226,7 @@
    "band": "r",
    "mjd": 61362.55326389987,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19abdktcl",
@@ -6236,7 +6236,7 @@
    "band": "r",
    "mjd": 61367.149664400145,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF21acjrqql",
@@ -6246,7 +6246,7 @@
    "band": "g",
    "mjd": 61362.225868099835,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF18abtgngl",
@@ -6256,7 +6256,7 @@
    "band": "g",
    "mjd": 61362.22255790001,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acdnprv",
@@ -6266,7 +6266,7 @@
    "band": "g",
    "mjd": 61362.20635419991,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18acsxkme",
@@ -6276,7 +6276,7 @@
    "band": "g",
    "mjd": 61362.24034720007,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF21abvuiwj",
@@ -6286,7 +6286,7 @@
    "band": "r",
    "mjd": 61366.13699069992,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF19ackimos",
@@ -6296,7 +6296,7 @@
    "band": "r",
    "mjd": 61365.5300925998,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18acpmwas",
@@ -6306,7 +6306,7 @@
    "band": "r",
    "mjd": 61362.54451389983,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20aafxzej",
@@ -6316,7 +6316,7 @@
    "band": "g",
    "mjd": 61365.53246530006,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF20ablxssr",
@@ -6326,7 +6326,7 @@
    "band": "g",
    "mjd": 61367.149664400145,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF19acvrogx",
@@ -6336,7 +6336,7 @@
    "band": "r",
    "mjd": 61366.38200230012,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18acaknkc",
@@ -6346,7 +6346,7 @@
    "band": "r",
    "mjd": 61362.23197920015,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aagqcqd",
@@ -6356,7 +6356,7 @@
    "band": "r",
    "mjd": 61366.386713000014,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19aaiohno",
@@ -6366,7 +6366,7 @@
    "band": "r",
    "mjd": 61366.263402800076,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18accnnrg",
@@ -6376,7 +6376,7 @@
    "band": "r",
    "mjd": 61365.53103009984,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acwxxrm",
@@ -6386,7 +6386,7 @@
    "band": "r",
    "mjd": 61365.52203699993,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acgcnjt",
@@ -6396,7 +6396,7 @@
    "band": "r",
    "mjd": 61366.370532399975,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18adodisr",
@@ -6406,7 +6406,7 @@
    "band": "g",
    "mjd": 61362.22539350018,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abtmqfh",
@@ -6416,7 +6416,7 @@
    "band": "r",
    "mjd": 61362.20635419991,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acmblej",
@@ -6426,7 +6426,7 @@
    "band": "g",
    "mjd": 61365.52346060006,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF21abycgve",
@@ -6436,7 +6436,7 @@
    "band": "g",
    "mjd": 61362.20776619995,
    "sources": "fink:(TNS) AGN; lasair:NT",
-   "age_days": 2705.2591884077046
+   "age_days": 2705.281939765293
   },
   {
    "object_id": "ZTF18aalndmk",
@@ -6446,7 +6446,7 @@
    "band": "g",
    "mjd": 61365.52251160005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20aahmtso",
@@ -6456,7 +6456,7 @@
    "band": "g",
    "mjd": 61362.477939799894,
    "sources": "fink:(TNS) TDE",
-   "age_days": 2770.464998507545
+   "age_days": 2770.487749865133
   },
   {
    "object_id": "ZTF19aatvlnx",
@@ -6466,7 +6466,7 @@
    "band": "r",
    "mjd": 61366.120833300054,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF24ablzlmw",
@@ -6476,7 +6476,7 @@
    "band": "r",
    "mjd": 61362.50229169987,
    "sources": "fink:(TNS) AGN",
-   "age_days": 1015.424593407799
+   "age_days": 1015.4473447653872
   },
   {
    "object_id": "ZTF20acmbgsw",
@@ -6486,7 +6486,7 @@
    "band": "r",
    "mjd": 61362.37351850001,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aabxrdf",
@@ -6496,7 +6496,7 @@
    "band": "r",
    "mjd": 61366.54644680023,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18accdjfl",
@@ -6506,7 +6506,7 @@
    "band": "r",
    "mjd": 61365.531990699936,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aauhjhz",
@@ -6516,7 +6516,7 @@
    "band": "r",
    "mjd": 61365.52346060006,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18abzhrem",
@@ -6526,7 +6526,7 @@
    "band": "r",
    "mjd": 61362.44332179986,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adamifw",
@@ -6536,7 +6536,7 @@
    "band": "r",
    "mjd": 61362.3824306,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF19acdudco",
@@ -6546,7 +6546,7 @@
    "band": "g",
    "mjd": 61362.474490699824,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF23abudayy",
@@ -6556,7 +6556,7 @@
    "band": "r",
    "mjd": 61365.533425900154,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158
+   "age_days": 1422.7235253652084
   },
   {
    "object_id": "ZTF25aagfhmz",
@@ -6566,7 +6566,7 @@
    "band": "g",
    "mjd": 61365.52251160005,
    "sources": "lasair:NT",
-   "age_days": 691.7007740076157
+   "age_days": 691.7235253652084
   },
   {
    "object_id": "ZTF19aafbzah",
@@ -6576,7 +6576,7 @@
    "band": "r",
    "mjd": 61365.52915510023,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aafvpnh",
@@ -6586,7 +6586,7 @@
    "band": "g",
    "mjd": 61366.5375926001,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF21achjcdh",
@@ -6596,7 +6596,7 @@
    "band": "g",
    "mjd": 61366.5394791998,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF19acfrcmr",
@@ -6606,7 +6606,7 @@
    "band": "r",
    "mjd": 61365.533425900154,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aafgcum",
@@ -6616,7 +6616,7 @@
    "band": "r",
    "mjd": 61362.50465280004,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adbbuiq",
@@ -6626,7 +6626,7 @@
    "band": "r",
    "mjd": 61366.38200230012,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF21aabxezz",
@@ -6636,7 +6636,7 @@
    "band": "g",
    "mjd": 61362.504189800005,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF20actzter",
@@ -6646,7 +6646,7 @@
    "band": "r",
    "mjd": 61365.53388890019,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aalniqz",
@@ -6656,7 +6656,7 @@
    "band": "r",
    "mjd": 61366.3922569002,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18acvhjkh",
@@ -6666,7 +6666,7 @@
    "band": "r",
    "mjd": 61366.388125000056,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18aaeixrj",
@@ -6676,7 +6676,7 @@
    "band": "r",
    "mjd": 61365.533425900154,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF18adbkrql",
@@ -6686,7 +6686,7 @@
    "band": "r",
    "mjd": 61365.53293980006,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acnexqi",
@@ -6696,7 +6696,7 @@
    "band": "r",
    "mjd": 61362.474490699824,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aahsyvy",
@@ -6706,7 +6706,7 @@
    "band": "r",
    "mjd": 61366.54695599992,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF22abtbryc",
@@ -6716,7 +6716,7 @@
    "band": "r",
    "mjd": 61365.52299770014,
    "sources": "lasair:NT",
-   "age_days": 1787.7007740076158
+   "age_days": 1787.7235253652082
   },
   {
    "object_id": "ZTF20acefous",
@@ -6726,7 +6726,7 @@
    "band": "g",
    "mjd": 61362.209861100186,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF23abueqzu",
@@ -6736,7 +6736,7 @@
    "band": "r",
    "mjd": 61366.53900460014,
    "sources": "lasair:NT",
-   "age_days": 1422.7007740076158
+   "age_days": 1422.7235253652084
   },
   {
    "object_id": "ZTF21aamfdnq",
@@ -6746,7 +6746,7 @@
    "band": "r",
    "mjd": 61366.54995370004,
    "sources": "lasair:NT",
-   "age_days": 2152.700774007616
+   "age_days": 2152.7235253652084
   },
   {
    "object_id": "ZTF19acdhvpy",
@@ -6756,7 +6756,7 @@
    "band": "g",
    "mjd": 61362.22539350018,
    "sources": "lasair:NT",
-   "age_days": 2883.700774007616
+   "age_days": 2883.7235253652084
   },
   {
    "object_id": "ZTF18aalngfo",
@@ -6766,7 +6766,7 @@
    "band": "r",
    "mjd": 61365.52251160005,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   },
   {
    "object_id": "ZTF20acwndap",
@@ -6776,7 +6776,7 @@
    "band": "r",
    "mjd": 61365.53246530006,
    "sources": "lasair:NT",
-   "age_days": 2518.700774007616
+   "age_days": 2518.7235253652084
   },
   {
    "object_id": "ZTF18aahrepa",
@@ -6786,7 +6786,7 @@
    "band": "r",
    "mjd": 61365.53150459984,
    "sources": "lasair:NT",
-   "age_days": 3248.7007740076156
+   "age_days": 3248.7235253652084
   }
  ],
  "lsst": {

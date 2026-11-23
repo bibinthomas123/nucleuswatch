@@ -1,6 +1,6 @@
 # Prospective test: weekly picks vs later spectra
 
-Generated 2026-11-23T16:55:31+00:00 by `validation/prospective.py`. 251 candidates tracked across 15 digests; 9 had no TNS type when picked and have one now.
+Generated 2026-11-23T17:27:21+00:00 by `validation/prospective.py`. 251 candidates tracked across 15 digests; 9 had no TNS type when picked and have one now.
 
 Only what the digest recorded at the time is used. Weeks before 2026-10-23 were backfilled on that
 date, so for those the broker outputs date from 2026-10-23, not from the week itself.
