@@ -1,0 +1,2618 @@
+{
+ "generated": "2026-11-30T17:44:59+00:00",
+ "created": "2026-11-30T17:53:06+00:00",
+ "backfill": false,
+ "nucleuswatch_version": "1.2.0",
+ "query": {
+  "recipe": "nuclear_transients",
+  "days": 7.0,
+  "startdate": "2026-11-23",
+  "stopdate": "2026-12-01",
+  "sources": [
+   "fink"
+  ],
+  "sources_requested": [
+   "fink",
+   "lasair"
+  ],
+  "fink_classes": [
+   "SN candidate",
+   "Early SN Ia candidate",
+   "SLSN candidate",
+   "Ambiguous",
+   "(TNS) TDE",
+   "(TNS) AGN",
+   "(SIMBAD) AGN",
+   "(SIMBAD) QSO",
+   "(SIMBAD) Seyfert1"
+  ],
+  "new_within_days": 365,
+  "flare_gap": 30,
+  "flare_lookback": 730,
+  "cuts": {
+   "mag_max": 20.0,
+   "distnr_max": 0.5,
+   "distpsnr1_max": 1.0,
+   "sgscore1_max": 0.5,
+   "ndethist_min": 2
+  },
+  "bright_mag": 19.0,
+  "brokers": [
+   "alerce",
+   "fink",
+   "lasair",
+   "antares"
+  ]
+ },
+ "errors": [
+  "lasair nuclear_candidates: https://lasair-ztf.lsst.ac.uk/api/query/: HTTP 500: <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>500 Internal Server Error</title>\n</head><body>\n<h1>Internal Server Error</h1>\n<p>The server encountered an internal error or\nmis"
+ ],
+ "funnel": {
+  "alerts_scanned": 860,
+  "objects_scanned": 348,
+  "passed_cuts": 51,
+  "by_source": {
+   "fink": 51,
+   "lasair": 0
+  },
+  "new": 41,
+  "known": 10
+ },
+ "n_candidates": 41,
+ "n_disagree": 16,
+ "n_agree": 24,
+ "n_bright": 18,
+ "n_tde_like": 0,
+ "n_known": 10,
+ "n_volunteer": 0,
+ "candidates": [
+  {
+   "object_id": "ZTF26acjfpzd",
+   "ra": 168.582991,
+   "dec": 20.714468,
+   "mag": 19.705593,
+   "band": "r",
+   "mjd": 61373.46557869995,
+   "distnr": 0.356598,
+   "distpsnr1": 0.21264406,
+   "sgscore1": 0.00333333,
+   "ndethist": 3,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61370.52046300005,
+   "first_pass_mjd": 61373.46557869995,
+   "sources": "fink:SN candidate",
+   "age_days": 4.2191116584217525,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "Bogus, SN",
+   "broker_labels": "alerce:bogus; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "bogus",
+     "category": "Bogus"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acjfpzd",
+    "fink": "https://fink-portal.org/ZTF26acjfpzd",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acjfpzd/"
+   },
+   "broker_errors": {
+    "antares": "https://api.antares.noirlab.edu/v1/loci: ZTF26acjfpzd not found"
+   },
+   "tns_name": "2026alcp",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J111419.92+204252.4; an r=20.70 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.33\" S, 0.04\" W from the galaxy centre.",
+   "n_detections": 3,
+   "first_mjd": 61370.52046300005,
+   "peak_mag": 19.5203,
+   "tier": "faint",
+   "tde_score": 0.134,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acixfif",
+   "ra": 167.261974,
+   "dec": -2.8784814,
+   "mag": 19.37897,
+   "band": "r",
+   "mjd": 61371.503055599984,
+   "distnr": 0.29527143,
+   "distpsnr1": 0.39929903,
+   "sgscore1": 0.015,
+   "ndethist": 3,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61370.49951389991,
+   "first_pass_mjd": 61371.503055599984,
+   "sources": "fink:SN candidate",
+   "age_days": 4.24006075856596,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acixfif",
+    "fink": "https://fink-portal.org/ZTF26acixfif",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026cyrwb0vzuygo",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acixfif/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akmr",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with APMUKS(BJ)B110629.78-023626.9; a G=19.47 mag galaxy found in the NED/GAIA catalogues. Its located 0.4\" from the galaxy core.",
+   "n_detections": 3,
+   "first_mjd": 61370.49951389991,
+   "peak_mag": 19.0508,
+   "tier": "faint",
+   "tde_score": 0.128,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acfonkq",
+   "ra": 338.7138353,
+   "dec": -13.4243592,
+   "mag": 18.953184,
+   "band": "r",
+   "mjd": 61367.144791699946,
+   "distnr": 0.108438045,
+   "distpsnr1": 0.43739417,
+   "sgscore1": 0.000625,
+   "ndethist": 13,
+   "fink_class": "Early SN Ia candidate",
+   "first_seen_mjd": 61350.127743099816,
+   "first_pass_mjd": 61367.144791699946,
+   "sources": "fink:Early SN Ia candidate",
+   "age_days": 24.611831558657286,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:Early SN Ia candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "Early SN Ia candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acfonkq",
+    "fink": "https://fink-portal.org/ZTF26acfonkq",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026wvpop4cdo3e8",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acfonkq/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026ajca",
+   "tns_type": "SN Ia",
+   "sherlock": "The transient is possibly associated with 91893387137101184; an r=20.63 mag galaxy found in the PS1 catalogue. Its located 0.11\" S, 0.30\" E from the galaxy centre.",
+   "n_detections": 15,
+   "first_mjd": 61350.127743099816,
+   "peak_mag": 18.91718864440918,
+   "tier": "bright",
+   "tde_score": 0.085,
+   "host": null,
+   "first_listed": "2026-11-16",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acjcdrs",
+   "ra": 30.5271536,
+   "dec": 0.655402,
+   "mag": 19.572512,
+   "band": "g",
+   "mjd": 61373.29605320003,
+   "distnr": 0.28373343,
+   "distpsnr1": 0.23658502,
+   "sgscore1": 0.0717976,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61371.23320600018,
+   "first_pass_mjd": 61373.247430600226,
+   "sources": "fink:SN candidate",
+   "age_days": 3.5063686582943774,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acjcdrs",
+    "fink": "https://fink-portal.org/ZTF26acjcdrs",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026y5xh83fukqba",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acjcdrs/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026alcy",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J020206.51+003919.7; an r=21.28 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.29\" S, 0.01\" W from the galaxy centre.",
+   "n_detections": 4,
+   "first_mjd": 61371.23320600018,
+   "peak_mag": 19.572511672973633,
+   "tier": "faint",
+   "tde_score": 0.071,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26achvezg",
+   "ra": 17.0234022,
+   "dec": 13.0212384,
+   "mag": 18.004137,
+   "band": "g",
+   "mjd": 61373.29982639989,
+   "distnr": 0.20572253,
+   "distpsnr1": 0.17486475,
+   "sgscore1": 0.0,
+   "ndethist": 11,
+   "fink_class": "Early SN Ia candidate",
+   "first_seen_mjd": 61362.220671299845,
+   "first_pass_mjd": 61369.17093749996,
+   "sources": "fink:Early SN Ia candidate; fink:SN candidate",
+   "age_days": 12.51890335862845,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:Early SN Ia candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "Early SN Ia candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26achvezg",
+    "fink": "https://fink-portal.org/ZTF26achvezg",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026hp8ynbasnr6n",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26achvezg/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akfm",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J010805.62+130116.4; an r=18.33 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.20\" S, 0.16\" W from the galaxy centre.",
+   "n_detections": 12,
+   "first_mjd": 61362.220671299845,
+   "peak_mag": 18.004137,
+   "tier": "bright",
+   "tde_score": 0.06,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acibtjn",
+   "ra": 144.9723053,
+   "dec": 27.4937737,
+   "mag": 18.390709,
+   "band": "g",
+   "mjd": 61371.46725689992,
+   "distnr": 0.27747363,
+   "distpsnr1": 0.35281643,
+   "sgscore1": 0.0,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61365.5546875,
+   "first_pass_mjd": 61370.46405090019,
+   "sources": "fink:SN candidate",
+   "age_days": 9.18488715847343,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "Bogus, SN",
+   "broker_labels": "alerce:bogus; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "bogus",
+     "category": "Bogus"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acibtjn",
+    "fink": "https://fink-portal.org/ZTF26acibtjn",
+    "antares": "https://antares.noirlab.edu/loci/ANT20269jtq82fh3x60",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acibtjn/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aksd",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J093953.36+272937.3; an r=19.40 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.13\" N, 0.20\" W from the galaxy centre.",
+   "n_detections": 5,
+   "first_mjd": 61370.447881899774,
+   "peak_mag": 18.390708923339844,
+   "tier": "bright",
+   "tde_score": 0.06,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acixgvn",
+   "ra": 176.1385231,
+   "dec": 4.8071874,
+   "mag": 19.531717,
+   "band": "r",
+   "mjd": 61371.50541670015,
+   "distnr": 0.25622478,
+   "distpsnr1": 0.30717707,
+   "sgscore1": 0.00291667,
+   "ndethist": 3,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61366.54743060004,
+   "first_pass_mjd": 61371.50541670015,
+   "sources": "fink:SN candidate",
+   "age_days": 8.192144058433769,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acixgvn",
+    "fink": "https://fink-portal.org/ZTF26acixgvn",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026h6bsix8gqj5h",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acixgvn/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akwk",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J114433.24+044825.9; an r=20.90 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.02\" N, 0.28\" E from the galaxy centre.",
+   "n_detections": 4,
+   "first_mjd": 61366.54743060004,
+   "peak_mag": 19.382034,
+   "tier": "faint",
+   "tde_score": 0.059,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acikvny",
+   "ra": 13.8167681,
+   "dec": -4.0108829,
+   "mag": 18.959316,
+   "band": "g",
+   "mjd": 61369.17188660009,
+   "distnr": 0.49659583,
+   "distpsnr1": 0.47070593,
+   "sgscore1": 0.0,
+   "ndethist": 2,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61368.24247690011,
+   "first_pass_mjd": 61369.17188660009,
+   "sources": "fink:SN candidate",
+   "age_days": 6.497097758365271,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acikvny",
+    "fink": "https://fink-portal.org/ZTF26acikvny",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026ugdz24g4h6rw",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acikvny/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akqk",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with APMUKS(BJ)B005243.40-041654.0; an r=19.56 mag galaxy found in the NED/SDSS/PS1 catalogues. Its located 0.25\" N, 0.02\" W from the galaxy centre.",
+   "n_detections": 10,
+   "first_mjd": 61368.24247690011,
+   "peak_mag": 18.56273,
+   "tier": "bright",
+   "tde_score": 0.047,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26aciimxs",
+   "ra": 119.9735983,
+   "dec": -1.8159115,
+   "mag": 18.930077,
+   "band": "g",
+   "mjd": 61372.4168866002,
+   "distnr": 0.4880189,
+   "distpsnr1": 0.6159891,
+   "sgscore1": 0.00525,
+   "ndethist": 5,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61366.53665510006,
+   "first_pass_mjd": 61371.46112270001,
+   "sources": "fink:SN candidate",
+   "age_days": 8.20291955841094,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "Bogus, SN",
+   "broker_labels": "alerce:bogus; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "bogus",
+     "category": "Bogus"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26aciimxs",
+    "fink": "https://fink-portal.org/ZTF26aciimxs",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026bxyewg9iud4l",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aciimxs/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aksq",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 105821199736661221; an r=20.83 mag galaxy found in the PS1 catalogue. Its located 0.57\" N, 0.48\" W from the galaxy centre.",
+   "n_detections": 7,
+   "first_mjd": 61366.53665510006,
+   "peak_mag": 18.6364688873291,
+   "tier": "bright",
+   "tde_score": 0.041,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acisktj",
+   "ra": 151.5165528,
+   "dec": 2.435827,
+   "mag": 18.55562,
+   "band": "g",
+   "mjd": 61371.44496530015,
+   "distnr": 0.26502863,
+   "distpsnr1": 0.19463784,
+   "sgscore1": 0.0565833,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61370.505740699824,
+   "first_pass_mjd": 61371.44496530015,
+   "sources": "fink:SN candidate",
+   "age_days": 4.233833958649484,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "Bogus, SN",
+   "broker_labels": "alerce:bogus; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "bogus",
+     "category": "Bogus"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acisktj",
+    "fink": "https://fink-portal.org/ZTF26acisktj",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026wld1yc1shnpj",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acisktj/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026ajoi",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 110921515166813442; an r=21.07 mag galaxy found in the PS1 catalogue. Its located 0.02\" S, 0.24\" W from the galaxy centre.",
+   "n_detections": 5,
+   "first_mjd": 61370.505740699824,
+   "peak_mag": 18.55562,
+   "tier": "bright",
+   "tde_score": 0.032,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acimvjg",
+   "ra": 31.8089449,
+   "dec": -5.9662632,
+   "mag": 18.882542,
+   "band": "g",
+   "mjd": 61371.23320600018,
+   "distnr": 0.38869306,
+   "distpsnr1": 0.3523448,
+   "sgscore1": 0.440167,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61369.190497700125,
+   "first_pass_mjd": 61371.23320600018,
+   "sources": "fink:SN candidate",
+   "age_days": 5.549076958348451,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "Bogus, SN",
+   "broker_labels": "alerce:bogus; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "bogus",
+     "category": "Bogus"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acimvjg",
+    "fink": "https://fink-portal.org/ZTF26acimvjg",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026dsas01ib8k4w",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acimvjg/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akwj",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 2MASXJ02071414-0558077; a J=13.68 mag galaxy found in the NED/SDSS/2MASS/PS1 catalogues. Its located 9.45\" N, 0.21\" E (15.3 Kpc) from the galaxy centre. A host z=0.088 implies a m - M = 38.01.",
+   "n_detections": 7,
+   "first_mjd": 61369.190497700125,
+   "peak_mag": 18.88254165649414,
+   "tier": "bright",
+   "tde_score": 0.032,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acempbi",
+   "ra": 317.0947397,
+   "dec": -3.6507968,
+   "mag": 19.728903,
+   "band": "r",
+   "mjd": 61368.09634259995,
+   "distnr": 0.33418274,
+   "distpsnr1": 0.41646495,
+   "sgscore1": 0.014375,
+   "ndethist": 15,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61347.1478587999,
+   "first_pass_mjd": 61368.09634259995,
+   "sources": "fink:SN candidate",
+   "age_days": 27.59171585857257,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SLSN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SLSN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acempbi",
+    "fink": "https://fink-portal.org/ZTF26acempbi",
+    "antares": "https://antares.noirlab.edu/loci/ANT20267oqx6mty4cyb",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acempbi/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aihx",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J210822.71-033903.1; an r=20.67 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.27\" N, 0.27\" E from the galaxy centre.",
+   "n_detections": 15,
+   "first_mjd": 61347.1478587999,
+   "peak_mag": 19.53697967529297,
+   "tier": "faint",
+   "tde_score": 0.031,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acfbavh",
+   "ra": 70.5224273,
+   "dec": 6.16036,
+   "mag": 19.515785,
+   "band": "r",
+   "mjd": 61373.37957180012,
+   "distnr": 0.2840518,
+   "distpsnr1": 0.32240188,
+   "sgscore1": 0.04725,
+   "ndethist": 17,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61349.40329860011,
+   "first_pass_mjd": 61371.33187500015,
+   "sources": "fink:SN candidate",
+   "age_days": 25.336276058362273,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, VarStar",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:VS",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "VS",
+     "category": "VarStar"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acfbavh",
+    "fink": "https://fink-portal.org/ZTF26acfbavh",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026b4i9pd3y7w3y",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acfbavh/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aimc",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with 3282992363053148928; a G=19.07 mag stellar source found in the GAIA catalogue. Its located 0.3\" from the stellar source core.",
+   "n_detections": 16,
+   "first_mjd": 61349.40329860011,
+   "peak_mag": 19.13823699951172,
+   "tier": "faint",
+   "tde_score": 0.024,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acfizds",
+   "ra": 11.8375505,
+   "dec": 7.7019342,
+   "mag": 18.966242,
+   "band": "r",
+   "mjd": 61367.1652199002,
+   "distnr": 0.33168754,
+   "distpsnr1": 0.44981423,
+   "sgscore1": 0.00416667,
+   "ndethist": 15,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61350.260532400105,
+   "first_pass_mjd": 61367.1652199002,
+   "sources": "fink:SN candidate",
+   "age_days": 24.47904225836828,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acfizds",
+    "fink": "https://fink-portal.org/ZTF26acfizds",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026um07dt2xtbq6",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acfizds/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aiok",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J004721.02+074206.6; an r=18.12 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.57\" N, 0.09\" W from the galaxy centre.",
+   "n_detections": 23,
+   "first_mjd": 61350.260532400105,
+   "peak_mag": 18.96624183654785,
+   "tier": "bright",
+   "tde_score": 0.023,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26aciegin",
+   "ra": 41.1250318,
+   "dec": -24.9726806,
+   "mag": 18.988623,
+   "band": "r",
+   "mjd": 61371.29309030017,
+   "distnr": 0.38382813,
+   "distpsnr1": 0.4477255,
+   "sgscore1": 0.000625,
+   "ndethist": 6,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61366.23024309985,
+   "first_pass_mjd": 61371.29309030017,
+   "sources": "fink:SN candidate",
+   "age_days": 8.509331558620033,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26aciegin",
+    "fink": "https://fink-portal.org/ZTF26aciegin",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026wjn22t0566fy",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aciegin/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aklv",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 02443001-2458215; a J=16.63 mag galaxy found in the 2MASS/PS1 catalogues. Its located 0.13\" S, 0.10\" W from the galaxy centre.",
+   "n_detections": 6,
+   "first_mjd": 61366.23024309985,
+   "peak_mag": 18.88719940185547,
+   "tier": "bright",
+   "tde_score": 0.021,
+   "host": null,
+   "first_listed": "2026-11-23",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acaeebu",
+   "ra": 148.5576476,
+   "dec": 4.8406466,
+   "mag": 19.771393,
+   "band": "r",
+   "mjd": 61371.51849539997,
+   "distnr": 0.34963837,
+   "distpsnr1": 0.1881255,
+   "sgscore1": 0.0,
+   "ndethist": 17,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61313.52744209999,
+   "first_pass_mjd": 61371.51849539997,
+   "sources": "fink:SN candidate",
+   "age_days": 61.212132558481244,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, TDE",
+   "broker_labels": "alerce:TDE; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "TDE",
+     "category": "TDE"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acaeebu",
+    "fink": "https://fink-portal.org/ZTF26acaeebu",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026vwoyfjet23am",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acaeebu/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aesv",
+   "tns_type": "SLSN-II",
+   "sherlock": "The transient is possibly associated with SDSS J095413.84+045026.2; an r=20.02 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.01\" N, 0.21\" W from the galaxy centre.",
+   "n_detections": 16,
+   "first_mjd": 61313.52744209999,
+   "peak_mag": 19.161699295043945,
+   "tier": "faint",
+   "tde_score": 0.021,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acfhigc",
+   "ra": 310.8738131,
+   "dec": -9.4462285,
+   "mag": 18.668663,
+   "band": "r",
+   "mjd": 61367.106898100115,
+   "distnr": 0.1351382,
+   "distpsnr1": 0.34271833,
+   "sgscore1": 0.0432083,
+   "ndethist": 5,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61351.09114579996,
+   "first_pass_mjd": 61367.106898100115,
+   "sources": "fink:SN candidate",
+   "age_days": 23.64842885851249,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acfhigc",
+    "fink": "https://fink-portal.org/ZTF26acfhigc",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026oycpim2sc0fq",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acfhigc/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aioe",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 96663108738625027; an r=20.05 mag galaxy found in the PS1 catalogue. Its located 0.53\" S, 0.32\" W from the galaxy centre.",
+   "n_detections": 6,
+   "first_mjd": 61351.09114579996,
+   "peak_mag": 18.53221893310547,
+   "tier": "bright",
+   "tde_score": 0.02,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26accpizp",
+   "ra": 158.0824658,
+   "dec": 15.2840669,
+   "mag": 19.483398,
+   "band": "r",
+   "mjd": 61371.51519680023,
+   "distnr": 0.45922202,
+   "distpsnr1": 0.574045,
+   "sgscore1": 0.000833333,
+   "ndethist": 8,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61333.53365739994,
+   "first_pass_mjd": 61371.51519680023,
+   "sources": "fink:SN candidate",
+   "age_days": 41.20591725853592,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIIn; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIIn",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26accpizp",
+    "fink": "https://fink-portal.org/ZTF26accpizp",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026msrydv58jhw1",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26accpizp/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026agva",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J103219.75+151702.9; an r=20.00 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.14\" S, 0.64\" E from the galaxy centre.",
+   "n_detections": 10,
+   "first_mjd": 61333.53365739994,
+   "peak_mag": 19.108734,
+   "tier": "faint",
+   "tde_score": 0.02,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26abyovks",
+   "ra": 136.3534102,
+   "dec": 21.2178622,
+   "mag": 19.155775,
+   "band": "r",
+   "mjd": 61370.44693290023,
+   "distnr": 0.35324904,
+   "distpsnr1": 0.3570932,
+   "sgscore1": 0.0197083,
+   "ndethist": 40,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61314.52104170015,
+   "first_pass_mjd": 61370.44693290023,
+   "sources": "fink:SN candidate",
+   "age_days": 60.21853295832261,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, TDE",
+   "broker_labels": "alerce:TDE; fink:SN candidate",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "TDE",
+     "category": "TDE"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26abyovks",
+    "fink": "https://fink-portal.org/ZTF26abyovks",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026q0optkc8ktlm",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26abyovks/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aeff",
+   "tns_type": "SN II",
+   "sherlock": "The transient is synonymous with SDSSJ090524.83%2B211304.0; a 19.00 mag galaxy found in the NED catalogue. Its located 0.2\" from the galaxy core.",
+   "n_detections": 40,
+   "first_mjd": 61314.52104170015,
+   "peak_mag": 19.14273452758789,
+   "tier": "faint",
+   "tde_score": 0.019,
+   "host": null,
+   "first_listed": "2026-10-24",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acdzykv",
+   "ra": 343.1206968,
+   "dec": 5.8074744,
+   "mag": 19.458235,
+   "band": "r",
+   "mjd": 61369.12479169993,
+   "distnr": 0.22691321,
+   "distpsnr1": 0.23893835,
+   "sgscore1": 0.0178274,
+   "ndethist": 37,
+   "fink_class": "Unknown",
+   "first_seen_mjd": 61323.19768519979,
+   "first_pass_mjd": 61367.14385419991,
+   "sources": "fink:SLSN candidate; fink:SN candidate",
+   "age_days": 51.54188945868373,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SLSN; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SLSN",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acdzykv",
+    "fink": "https://fink-portal.org/ZTF26acdzykv",
+    "antares": "https://antares.noirlab.edu/loci/ANT202665l9fvcki0d0",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acdzykv/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026ahqi",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J225228.95+054826.7; an r=21.56 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.12\" N, 0.15\" E from the galaxy centre.",
+   "n_detections": 37,
+   "first_mjd": 61323.19768519979,
+   "peak_mag": 19.458234786987305,
+   "tier": "faint",
+   "tde_score": 0.018,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acfhfye",
+   "ra": 329.3247855,
+   "dec": -17.4898216,
+   "mag": 19.116678,
+   "band": "r",
+   "mjd": 61367.14620369999,
+   "distnr": 0.08479967,
+   "distpsnr1": 0.15509853,
+   "sgscore1": 0.491506,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61351.08879629988,
+   "first_pass_mjd": 61367.14620369999,
+   "sources": "fink:SN candidate",
+   "age_days": 23.650778358591197,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, VarStar",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:VS",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "VS",
+     "category": "VarStar"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acfhfye",
+    "fink": "https://fink-portal.org/ZTF26acfhfye",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026qnr2bkgi5h1q",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acfhfye/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akoa",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with 6825130472784379648; a G=19.60 mag stellar source found in the GAIA catalogue. Its located 0.4\" from the stellar source core.",
+   "n_detections": 4,
+   "first_mjd": 61351.08879629988,
+   "peak_mag": 19.021532,
+   "tier": "faint",
+   "tde_score": 0.017,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26aciutfx",
+   "ra": 34.8777996,
+   "dec": 5.4856716,
+   "mag": 19.460848,
+   "band": "r",
+   "mjd": 61373.24790510023,
+   "distnr": 0.4066339,
+   "distpsnr1": 0.5064179,
+   "sgscore1": 0.0,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61369.19239579979,
+   "first_pass_mjd": 61373.24790510023,
+   "sources": "fink:SN candidate",
+   "age_days": 5.547178858680127,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26aciutfx",
+    "fink": "https://fink-portal.org/ZTF26aciutfx",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026infu7qdqtar1",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aciutfx/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akuu",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J021930.67+052908.8; an r=18.65 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.76\" S, 0.03\" E from the galaxy centre.",
+   "n_detections": 8,
+   "first_mjd": 61369.19239579979,
+   "peak_mag": 19.460847854614258,
+   "tier": "faint",
+   "tde_score": 0.013,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF18abxnydk",
+   "ra": 0.9136079,
+   "dec": -12.871987,
+   "mag": 18.579111,
+   "band": "r",
+   "mjd": 61367.14777779998,
+   "distnr": 0.0984994,
+   "distpsnr1": 0.16460171,
+   "sgscore1": 0.0,
+   "ndethist": 98,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61297.31478009978,
+   "first_pass_mjd": 61367.14777779998,
+   "sources": "fink:SN candidate",
+   "age_days": 77.42479455869034,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, VarStar",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:VS",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "VS",
+     "category": "VarStar"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF18abxnydk",
+    "fink": "https://fink-portal.org/ZTF18abxnydk",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026lpcsemkwo23q",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF18abxnydk/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026abui",
+   "tns_type": "SN Ib",
+   "sherlock": "The transient is synonymous with 2420947342472989952; a G=19.68 mag stellar source found in the GAIA catalogue. Its located 0.5\" from the stellar source core.",
+   "n_detections": 100,
+   "first_mjd": 61297.31478009978,
+   "peak_mag": 17.486146926879883,
+   "tier": "bright",
+   "tde_score": 0.011,
+   "host": null,
+   "first_listed": "2026-09-18",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26achsrcg",
+   "ra": 142.8300834,
+   "dec": 5.4395626,
+   "mag": 18.682255,
+   "band": "r",
+   "mjd": 61370.456770800054,
+   "distnr": 0.44999757,
+   "distpsnr1": 0.45520863,
+   "sgscore1": 0.00291667,
+   "ndethist": 8,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61356.461458299775,
+   "first_pass_mjd": 61370.456770800054,
+   "sources": "fink:SN candidate",
+   "age_days": 18.278116358698753,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:SN candidate",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26achsrcg",
+    "fink": "https://fink-portal.org/ZTF26achsrcg",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026gpt0zyz1wcai",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26achsrcg/"
+   },
+   "broker_errors": {},
+   "tns_name": null,
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with SDSSJ093119.20%2B052621.9; an r=17.61 mag galaxy found in the NED/SDSS catalogues. Its located 0.5\" (0.7 Kpc) from the galaxy core. A host z=0.076 implies a m - M = 37.68.",
+   "n_detections": 10,
+   "first_mjd": 61356.461458299775,
+   "peak_mag": 18.682254791259766,
+   "tier": "bright",
+   "tde_score": 0.01,
+   "host": null,
+   "first_listed": "2026-11-16",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26aciihuv",
+   "ra": 175.2684253,
+   "dec": -7.2120992,
+   "mag": 19.606468,
+   "band": "r",
+   "mjd": 61373.54915509978,
+   "distnr": 0.45027524,
+   "distpsnr1": 0.42361957,
+   "sgscore1": 0.0,
+   "ndethist": 3,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61366.54899309995,
+   "first_pass_mjd": 61373.54915509978,
+   "sources": "fink:SN candidate",
+   "age_days": 8.190581558526901,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26aciihuv",
+    "fink": "https://fink-portal.org/ZTF26aciihuv",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aciihuv/"
+   },
+   "broker_errors": {
+    "antares": "https://api.antares.noirlab.edu/v1/loci: ZTF26aciihuv not found"
+   },
+   "tns_name": null,
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with GALEXASCJ114104.51-071243.2; a 19.76 mag galaxy found in the NED catalogue. Its located 0.9\" from the galaxy core.",
+   "n_detections": 3,
+   "first_mjd": 61366.54899309995,
+   "peak_mag": 19.257792,
+   "tier": "faint",
+   "tde_score": 0.01,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acjgmju",
+   "ra": 229.5067805,
+   "dec": 16.0332027,
+   "mag": 18.806719,
+   "band": "r",
+   "mjd": 61373.56271990016,
+   "distnr": 0.4711703,
+   "distpsnr1": 0.5221331,
+   "sgscore1": 0.0025,
+   "ndethist": 3,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61371.560682899784,
+   "first_pass_mjd": 61373.56271990016,
+   "sources": "fink:SN candidate",
+   "age_days": 3.178891758689133,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acjgmju",
+    "fink": "https://fink-portal.org/ZTF26acjgmju",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acjgmju/"
+   },
+   "broker_errors": {
+    "antares": "https://api.antares.noirlab.edu/v1/loci: ZTF26acjgmju not found"
+   },
+   "tns_name": "2026albx",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J151801.63+160159.1; an r=19.42 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.60\" N, 0.13\" W from the galaxy centre.",
+   "n_detections": 3,
+   "first_mjd": 61371.560682899784,
+   "peak_mag": 18.806719,
+   "tier": "bright",
+   "tde_score": 0.008,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acieesj",
+   "ra": 37.3562356,
+   "dec": -15.6908192,
+   "mag": 19.52702,
+   "band": "r",
+   "mjd": 61373.23090279987,
+   "distnr": 0.4127748,
+   "distpsnr1": 0.5161478,
+   "sgscore1": 0.00458333,
+   "ndethist": 4,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61362.225868099835,
+   "first_pass_mjd": 61373.23090279987,
+   "sources": "fink:SN candidate",
+   "age_days": 12.51370655863866,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acieesj",
+    "fink": "https://fink-portal.org/ZTF26acieesj",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026695ej5snaf18",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acieesj/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aklw",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 89170373563551493; an r=19.05 mag galaxy found in the PS1 catalogue. Its located 0.22\" S, 0.36\" W from the galaxy centre.",
+   "n_detections": 5,
+   "first_mjd": 61362.225868099835,
+   "peak_mag": 19.4587,
+   "tier": "faint",
+   "tde_score": 0.008,
+   "host": null,
+   "first_listed": "2026-11-23",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acixvmn",
+   "ra": 179.5953602,
+   "dec": -12.6532791,
+   "mag": 19.21438,
+   "band": "r",
+   "mjd": 61371.55142359994,
+   "distnr": 0.26851624,
+   "distpsnr1": 0.13773352,
+   "sgscore1": 0.001,
+   "ndethist": 2,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61370.55151619995,
+   "first_pass_mjd": 61371.55142359994,
+   "sources": "fink:SN candidate",
+   "age_days": 4.188058458523301,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acixvmn",
+    "fink": "https://fink-portal.org/ZTF26acixvmn",
+    "antares": "https://antares.noirlab.edu/loci/ANT20263ul17hokblm2",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acixvmn/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akwr",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 92811795953316376; an r=20.90 mag galaxy found in the PS1 catalogue. Its located 0.03\" S, 0.48\" E from the galaxy centre.",
+   "n_detections": 3,
+   "first_mjd": 61370.55151619995,
+   "peak_mag": 19.21438,
+   "tier": "faint",
+   "tde_score": 0.007,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26accxsny",
+   "ra": 159.3157441,
+   "dec": 5.6798852,
+   "mag": 19.544333,
+   "band": "r",
+   "mjd": 61371.50259259995,
+   "distnr": 0.11049683,
+   "distpsnr1": 0.18102098,
+   "sgscore1": 0.01125,
+   "ndethist": 9,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61338.53638890013,
+   "first_pass_mjd": 61371.50259259995,
+   "sources": "fink:SN candidate",
+   "age_days": 36.20318575834244,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, TDE",
+   "broker_labels": "alerce:TDE; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "TDE",
+     "category": "TDE"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26accxsny",
+    "fink": "https://fink-portal.org/ZTF26accxsny",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026vzv1aa0ci9mn",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26accxsny/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026agvx",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSSJ103715.51%2B054047.9; an r=22.26 mag galaxy found in the NED/PS1 catalogues. Its located 0.19\" S, 4.03\" E from the galaxy centre.",
+   "n_detections": 9,
+   "first_mjd": 61338.53638890013,
+   "peak_mag": 18.573299407958984,
+   "tier": "faint",
+   "tde_score": 0.006,
+   "host": null,
+   "first_listed": "2026-11-02",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26achsmfk",
+   "ra": 111.6370733,
+   "dec": 10.012959,
+   "mag": 18.865837,
+   "band": "r",
+   "mjd": 61369.35077549983,
+   "distnr": 0.2240369,
+   "distpsnr1": 0.15489359,
+   "sgscore1": 0.0,
+   "ndethist": 11,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61354.43293979997,
+   "first_pass_mjd": 61369.35077549983,
+   "sources": "fink:Early SN Ia candidate; fink:SN candidate",
+   "age_days": 20.306634858505276,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SN; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "SN",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26achsmfk",
+    "fink": "https://fink-portal.org/ZTF26achsmfk",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026apssl3wgvnur",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26achsmfk/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akcq",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 120011116371336054; an r=20.37 mag galaxy found in the PS1 catalogue. Its located 0.17\" S, 0.02\" E from the galaxy centre.",
+   "n_detections": 15,
+   "first_mjd": 61354.43293979997,
+   "peak_mag": 18.865837,
+   "tier": "bright",
+   "tde_score": 0.005,
+   "host": null,
+   "first_listed": "2026-11-23",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26abzidlp",
+   "ra": 304.1091096,
+   "dec": -1.0222058,
+   "mag": 19.442413,
+   "band": "r",
+   "mjd": 61368.09965279978,
+   "distnr": 0.35790232,
+   "distpsnr1": 0.2554767,
+   "sgscore1": 0.029625,
+   "ndethist": 38,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61318.1276273001,
+   "first_pass_mjd": 61368.09965279978,
+   "sources": "fink:SN candidate",
+   "age_days": 56.61194735837489,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26abzidlp",
+    "fink": "https://fink-portal.org/ZTF26abzidlp",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026escts1xz91gx",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26abzidlp/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aeji",
+   "tns_type": "SN Ia",
+   "sherlock": "The transient is possibly associated with SDSS J201626.17-010119.7; an r=18.67 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.30\" S, 0.15\" E from the galaxy centre.",
+   "n_detections": 38,
+   "first_mjd": 61318.1276273001,
+   "peak_mag": 18.154035568237305,
+   "tier": "faint",
+   "tde_score": 0.005,
+   "host": null,
+   "first_listed": "2026-10-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26abvzqye",
+   "ra": 68.4352885,
+   "dec": -12.0362255,
+   "mag": 19.530624,
+   "band": "r",
+   "mjd": 61372.33245369978,
+   "distnr": 0.14593408,
+   "distpsnr1": 0.25261262,
+   "sgscore1": 0.0175417,
+   "ndethist": 26,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61300.46416669991,
+   "first_pass_mjd": 61372.33245369978,
+   "sources": "fink:SN candidate",
+   "age_days": 74.27540795856476,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "AGN, SN, VarStar",
+   "broker_labels": "alerce:AGN; fink:SN candidate; lasair:VS",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "AGN",
+     "category": "AGN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "VS",
+     "category": "VarStar"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26abvzqye",
+    "fink": "https://fink-portal.org/ZTF26abvzqye",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026294xiqgz0u0b",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26abvzqye/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026ainy",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with 3178190071493702016; a G=19.09 mag stellar source found in the GAIA catalogue. Its located 0.1\" from the stellar source core.",
+   "n_detections": 30,
+   "first_mjd": 61300.46416669991,
+   "peak_mag": 19.530624,
+   "tier": "faint",
+   "tde_score": 0.005,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acbyldz",
+   "ra": 6.3660687,
+   "dec": 20.2437049,
+   "mag": 16.979706,
+   "band": "g",
+   "mjd": 61369.17613429995,
+   "distnr": 0.22404972,
+   "distpsnr1": 0.3305684,
+   "sgscore1": 0.5,
+   "ndethist": 49,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61332.30178239988,
+   "first_pass_mjd": 61369.17613429995,
+   "sources": "fink:SN candidate",
+   "age_days": 42.4377922585918,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNII; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNII",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acbyldz",
+    "fink": "https://fink-portal.org/ZTF26acbyldz",
+    "antares": "https://antares.noirlab.edu/loci/ANT20268ctmlmjsqlsu",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acbyldz/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026afqd",
+   "tns_type": "SN IIP",
+   "sherlock": "The transient is possibly associated with SDSS J002528.49+201439.4; an r=21.15 mag galaxy found in the SDSS catalogue. Its located 2.05\" S, 8.93\" W (2.8 Kpc) from the galaxy centre. A host z=0.015 implies a m - M = 34.04.",
+   "n_detections": 61,
+   "first_mjd": 61332.30178239988,
+   "peak_mag": 16.381425857543945,
+   "tier": "bright",
+   "tde_score": 0.004,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF24aaskltj",
+   "ra": 351.6458814,
+   "dec": -12.3993528,
+   "mag": 18.512447,
+   "band": "r",
+   "mjd": 61369.12290510023,
+   "distnr": 0.37007532,
+   "distpsnr1": 0.43889683,
+   "sgscore1": 0.070875,
+   "ndethist": 134,
+   "fink_class": "Unknown",
+   "first_seen_mjd": 58773.26379630016,
+   "first_pass_mjd": 61369.12290510023,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 2601.475778358312,
+   "flare_onset_mjd": 61214.43402779987,
+   "prior_alerts": 0,
+   "consensus": "insufficient",
+   "categories": "AGN",
+   "broker_labels": "alerce:AGN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "AGN",
+     "category": "AGN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF24aaskltj",
+    "fink": "https://fink-portal.org/ZTF24aaskltj",
+    "antares": "https://antares.noirlab.edu/loci/ANT20224oxt3fi90nz0",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF24aaskltj/"
+   },
+   "broker_errors": {},
+   "tns_name": "2022aamy",
+   "tns_type": "AGN",
+   "sherlock": "The transient is synonymous with 2MASXJ23263506-1223577; a G=18.00 mag galaxy found in the NED/GAIA catalogues. Its located 0.4\" (0.5 Kpc) from the galaxy core. A host z=0.061 implies a m - M = 37.19.",
+   "n_detections": 110,
+   "first_mjd": 59815.42511569988,
+   "peak_mag": 18.15559196472168,
+   "tier": "bright",
+   "tde_score": 0.004,
+   "host": null,
+   "first_listed": "2026-10-24",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26abyovph",
+   "ra": 132.5276173,
+   "dec": -7.7593209,
+   "mag": 19.369816,
+   "band": "r",
+   "mjd": 61373.461331000086,
+   "distnr": 0.34879315,
+   "distpsnr1": 0.37110513,
+   "sgscore1": 0.0644583,
+   "ndethist": 18,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61314.52379629994,
+   "first_pass_mjd": 61371.49538190011,
+   "sources": "fink:SN candidate",
+   "age_days": 60.21577835853532,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "AGN, SN",
+   "broker_labels": "alerce:AGN; fink:SN candidate; antares:AGN; lasair:AGN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "AGN",
+     "category": "AGN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "antares",
+     "classifier": "catalog_agn",
+     "label": "AGN",
+     "category": "AGN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "AGN",
+     "category": "AGN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26abyovph",
+    "fink": "https://fink-portal.org/ZTF26abyovph",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026mvns2vgrjzn9",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26abyovph/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aeuu",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with WISEAJ085006.61-074533.; an unknown-mag AGN found in the MILLIQUAS catalogue. Its located 0.5\" from the AGN core.",
+   "n_detections": 16,
+   "first_mjd": 61314.52379629994,
+   "peak_mag": 18.9957,
+   "tier": "faint",
+   "tde_score": 0.004,
+   "host": null,
+   "first_listed": "2026-11-23",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26achuqij",
+   "ra": 183.4802304,
+   "dec": 12.3706957,
+   "mag": 19.65446,
+   "band": "r",
+   "mjd": 61371.507291700225,
+   "distnr": 0.42724574,
+   "distpsnr1": 0.38562813,
+   "sgscore1": 0.0,
+   "ndethist": 6,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61356.54657409992,
+   "first_pass_mjd": 61371.507291700225,
+   "sources": "fink:SN candidate",
+   "age_days": 18.19300055855274,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "SN, TDE",
+   "broker_labels": "alerce:TDE; fink:SN candidate",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "TDE",
+     "category": "TDE"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26achuqij",
+    "fink": "https://fink-portal.org/ZTF26achuqij",
+    "antares": "https://antares.noirlab.edu/loci/ANT202622g1t5h8pxsk",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26achuqij/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026akfl",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with SDSSJ121355.23%2B122214.5; a 19.60 mag galaxy found in the NED catalogue. Its located 0.5\" from the galaxy core.",
+   "n_detections": 8,
+   "first_mjd": 61356.54657409992,
+   "peak_mag": 19.61833381652832,
+   "tier": "faint",
+   "tde_score": 0.004,
+   "host": null,
+   "first_listed": "2026-11-23",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acbeeds",
+   "ra": 44.913642,
+   "dec": 28.508759,
+   "mag": 19.227457,
+   "band": "r",
+   "mjd": 61369.3277083002,
+   "distnr": 0.10247673,
+   "distpsnr1": 0.3344991,
+   "sgscore1": 0.0174167,
+   "ndethist": 53,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61327.327719899826,
+   "first_pass_mjd": 61369.3277083002,
+   "sources": "fink:SN candidate",
+   "age_days": 47.41185475864768,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acbeeds",
+    "fink": "https://fink-portal.org/ZTF26acbeeds",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026fu2bjr4ytjor",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acbeeds/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026afnk",
+   "tns_type": "SN Ia",
+   "sherlock": "The transient is possibly associated with 142210449137581092; an r=19.60 mag galaxy found in the PS1 catalogue. Its located 0.01\" S, 0.16\" W from the galaxy centre.",
+   "n_detections": 58,
+   "first_mjd": 61327.327719899826,
+   "peak_mag": 18.45191764831543,
+   "tier": "faint",
+   "tde_score": 0.003,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26accyoly",
+   "ra": 319.3919891,
+   "dec": -10.5432466,
+   "mag": 19.466082,
+   "band": "r",
+   "mjd": 61367.14149310021,
+   "distnr": 0.36308712,
+   "distpsnr1": 0.35719565,
+   "sgscore1": 0.0025,
+   "ndethist": 25,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61339.11866899999,
+   "first_pass_mjd": 61367.120208300184,
+   "sources": "fink:SN candidate",
+   "age_days": 35.620905658484844,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIa; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIa",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26accyoly",
+    "fink": "https://fink-portal.org/ZTF26accyoly",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026mz56lmhsd3ei",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26accyoly/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026agwg",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with SDSS J211734.09-103235.6; an r=19.70 mag galaxy found in the SDSS/PS1 catalogues. Its located 0.12\" S, 0.39\" W from the galaxy centre.",
+   "n_detections": 25,
+   "first_mjd": 61339.11866899999,
+   "peak_mag": 18.778005599975586,
+   "tier": "faint",
+   "tde_score": 0.003,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  },
+  {
+   "object_id": "ZTF26acaotvh",
+   "ra": 136.3976666,
+   "dec": -15.886713,
+   "mag": 16.64064,
+   "band": "r",
+   "mjd": 61371.494907400105,
+   "distnr": 0.37920266,
+   "distpsnr1": 0.17450929,
+   "sgscore1": 0.0,
+   "ndethist": 12,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61321.52629629988,
+   "first_pass_mjd": 61370.48043979984,
+   "sources": "fink:SN candidate",
+   "age_days": 53.2132783585912,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "CV/Nova, SN",
+   "broker_labels": "alerce:CV/Nova; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "CV/Nova",
+     "category": "CV/Nova"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acaotvh",
+    "fink": "https://fink-portal.org/ZTF26acaotvh",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026gqb6z8sjocx5",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acaotvh/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026aexj",
+   "tns_type": "SN IIn",
+   "sherlock": "The transient is possibly associated with 88931363976506382; an r=19.58 mag galaxy found in the PS1 catalogue. Its located 0.13\" S, 0.14\" E from the galaxy centre.",
+   "n_detections": 13,
+   "first_mjd": 61321.52629629988,
+   "peak_mag": 16.52042,
+   "tier": "bright",
+   "tde_score": 0.002,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26aciaxne",
+   "ra": 122.2152731,
+   "dec": -13.8023054,
+   "mag": 18.925484,
+   "band": "r",
+   "mjd": 61371.500104200095,
+   "distnr": 0.09182588,
+   "distpsnr1": 0.13683105,
+   "sgscore1": 0.5,
+   "ndethist": 6,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61365.48134260019,
+   "first_pass_mjd": 61371.500104200095,
+   "sources": "fink:SN candidate",
+   "age_days": 9.258232058280555,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "disagree",
+   "categories": "Bogus, SN, VarStar",
+   "broker_labels": "alerce:bogus; fink:SN candidate; lasair:VS",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "stamp_classifier",
+     "label": "bogus",
+     "category": "Bogus"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "VS",
+     "category": "VarStar"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26aciaxne",
+    "fink": "https://fink-portal.org/ZTF26aciaxne",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026iasjfz009sag",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26aciaxne/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026ajru",
+   "tns_type": null,
+   "sherlock": "The transient is synonymous with 5725146634831743232; a G=19.46 mag stellar source found in the GAIA catalogue. Its located 0.2\" from the stellar source core.",
+   "n_detections": 4,
+   "first_mjd": 61370.52299770014,
+   "peak_mag": 18.840742,
+   "tier": "bright",
+   "tde_score": 0.002,
+   "host": null,
+   "first_listed": "2026-11-30",
+   "returning": false
+  },
+  {
+   "object_id": "ZTF26acbuqgx",
+   "ra": 58.3130332,
+   "dec": -10.1817777,
+   "mag": 19.022757,
+   "band": "r",
+   "mjd": 61371.35137729999,
+   "distnr": 0.4021137,
+   "distpsnr1": 0.36578903,
+   "sgscore1": 0.01675,
+   "ndethist": 39,
+   "fink_class": "SN candidate",
+   "first_seen_mjd": 61331.341261600144,
+   "first_pass_mjd": 61369.311469899956,
+   "sources": "fink:SN candidate",
+   "age_days": 43.39831305832922,
+   "flare_onset_mjd": null,
+   "prior_alerts": null,
+   "consensus": "agree",
+   "categories": "SN",
+   "broker_labels": "alerce:SNIIn; fink:SN candidate; lasair:SN",
+   "votes": [
+    {
+     "broker": "alerce",
+     "classifier": "lc_classifier_BHRF_forced_phot",
+     "label": "SNIIn",
+     "category": "SN"
+    },
+    {
+     "broker": "fink",
+     "classifier": "fink_classification",
+     "label": "SN candidate",
+     "category": "SN"
+    },
+    {
+     "broker": "lasair",
+     "classifier": "sherlock",
+     "label": "SN",
+     "category": "SN"
+    }
+   ],
+   "links": {
+    "alerce": "https://alerce.online/object/ZTF26acbuqgx",
+    "fink": "https://fink-portal.org/ZTF26acbuqgx",
+    "antares": "https://antares.noirlab.edu/loci/ANT2026mcucjnm32orp",
+    "lasair": "https://lasair-ztf.lsst.ac.uk/objects/ZTF26acbuqgx/"
+   },
+   "broker_errors": {},
+   "tns_name": "2026ahxt",
+   "tns_type": null,
+   "sherlock": "The transient is possibly associated with 03531513-1010539; a J=16.78 mag galaxy found in the 2MASS/PS1 catalogues. Its located 0.17\" S, 0.03\" W from the galaxy centre.",
+   "n_detections": 44,
+   "first_mjd": 61331.341261600144,
+   "peak_mag": 18.823122,
+   "tier": "faint",
+   "tde_score": 0.002,
+   "host": null,
+   "first_listed": "2026-11-09",
+   "returning": true
+  }
+ ],
+ "known": [
+  {
+   "object_id": "ZTF18abvpnnb",
+   "ra": 338.2298041,
+   "dec": -3.047295,
+   "mag": 17.489477,
+   "band": "g",
+   "mjd": 61371.08534719981,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 3273.652155658485
+  },
+  {
+   "object_id": "ZTF18adkbtan",
+   "ra": 124.2129743,
+   "dec": 18.0471643,
+   "mag": 17.57801,
+   "band": "g",
+   "mjd": 61370.43729169993,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 3111.563336258543
+  },
+  {
+   "object_id": "ZTF18aawwbqm",
+   "ra": 124.2129317,
+   "dec": 18.0471769,
+   "mag": 17.616438,
+   "band": "g",
+   "mjd": 61369.38660879992,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 3111.563336258543
+  },
+  {
+   "object_id": "ZTF20aanlygx",
+   "ra": 56.0120847,
+   "dec": -18.6246812,
+   "mag": 17.657377,
+   "band": "r",
+   "mjd": 61369.325127299875,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 2644.2614380584782
+  },
+  {
+   "object_id": "ZTF19abcegcy",
+   "ra": 333.3899437,
+   "dec": -22.5143779,
+   "mag": 17.996101,
+   "band": "g",
+   "mjd": 61369.126863399986,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 2917.633764458609
+  },
+  {
+   "object_id": "ZTF22aaqccka",
+   "ra": 6.1696537,
+   "dec": -0.5055004,
+   "mag": 18.01846,
+   "band": "g",
+   "mjd": 61373.300775500014,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 2601.4743663582703
+  },
+  {
+   "object_id": "ZTF18acuavde",
+   "ra": 54.0230292,
+   "dec": -26.6078046,
+   "mag": 18.63537,
+   "band": "g",
+   "mjd": 61368.29449070012,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 2985.258822358468
+  },
+  {
+   "object_id": "ZTF21acnwaqk",
+   "ra": 123.0514498,
+   "dec": -13.1558735,
+   "mag": 18.646797,
+   "band": "g",
+   "mjd": 61371.435000000056,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 2787.550535258626
+  },
+  {
+   "object_id": "ZTF18acessji",
+   "ra": 301.3324345,
+   "dec": 4.7866169,
+   "mag": 18.726366,
+   "band": "r",
+   "mjd": 61368.100590299815,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 3127.244771458463
+  },
+  {
+   "object_id": "ZTF19abuomnw",
+   "ra": 341.7390283,
+   "dec": -3.7681593,
+   "mag": 19.109367,
+   "band": "g",
+   "mjd": 61371.08534719981,
+   "sources": "fink:(TNS) AGN",
+   "age_days": 3273.652155658485
+  }
+ ],
+ "lsst": {
+  "query": {
+   "recipe": "lsst_nuclear_transients",
+   "survey": "lsst",
+   "days": 7.0,
+   "startdate": "2026-11-23",
+   "stopdate": "2026-12-01",
+   "tag": "extragalactic_lt20mag_candidate",
+   "mag_max": 20.0,
+   "max_offset": 0.5,
+   "host_catalogue": "ls_dr10.tractor"
+  },
+  "funnel": {
+   "alerts_scanned": 51,
+   "objects_scanned": 18,
+   "bright": 18,
+   "passed_cuts": 0,
+   "new": 0
+  },
+  "errors": [
+   "host catalogue: request to https://datalab.noirlab.edu/tap/sync failed: HTTPSConnectionPool(host='datalab.noirlab.edu', port=443): Max retries exceeded with url: /tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+t.ra%2C+t.dec%2C+t.type%2C+t.shape_r%2C+t.flux_g%2C+t.flux_r%2C+t.flux_z%2C+t.mw_transmission_g%2C+t.mw_transmission_r%2C+t.mw_transmission_z%2C+p.z_phot_median%2C+p.z_phot_std%2C+p.z_spec+FROM+ls_dr10.tractor+t+LEFT+JOIN+ls_dr10.photo_z+p+ON+t.ls_id+%3D+p.ls_id+WHERE+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+35.0509431%2C+-3.6866011%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+36.7946595%2C+-4.4884757%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+7.5397490%2C+-43.8960652%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+8.8150815%2C+-43.5660751%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+8.1249592%2C+-42.9306503%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+9.8273967%2C+-42.4757467%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+10.3670410%2C+-44.6456624%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+64.8955695%2C+-49.0123315%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+64.0798470%2C+-48.0701552%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+61.8588083%2C+-47.3316504%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+58.5600090%2C+-47.8201488%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+60.6712103%2C+-47.9216571%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+57.3039259%2C+-48.9735739%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+52.5927564%2C+-29.5197576%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+10.8723679%2C+-43.5321232%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+8.0082515%2C+-44.3531163%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+9.3289679%2C+-44.9040414%2C+0.0005556%29+OR+%27t%27%3Dq3c_radial_query%28t.ra%2C+t.dec%2C+10.9715208%2C+-45.5034165%2C+0.0005556%29 (Caused by ResponseError('too many 502 error responses'))"
+  ],
+  "candidates": []
+ },
+ "n_new_this_week": 20
+}

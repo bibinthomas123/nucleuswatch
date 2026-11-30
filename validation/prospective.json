@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-23T17:27:21+00:00",
- "n_weeks": 15,
- "n_tracked": 251,
+ "generated": "2026-11-30T18:04:16+00:00",
+ "n_weeks": 16,
+ "n_tracked": 271,
  "rows": [
   {
    "object_id": "ZTF26acakche",
@@ -119,12 +119,25 @@
    "mag": 19.051579,
    "tns_now": "SN Ia",
    "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26acfonkq",
+   "week": "2026-11-16",
+   "recorded": "2026-11-16T14:20:19+00:00",
+   "backfill": false,
+   "consensus": "agree",
+   "alerce_vote": "SN",
+   "tde_score": 0.005,
+   "tns_then": null,
+   "mag": 19.840084,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
   }
  ],
  "summary": {
   "by_consensus": {
    "agree": [
-    4,
+    5,
     0
    ],
    "disagree": [
@@ -138,7 +151,7 @@
   },
   "by_alerce_vote": {
    "other / none": [
-    8,
+    9,
     0
    ],
    "TDE": [
@@ -152,12 +165,12 @@
     0
    ],
    "< 0.1": [
-    8,
+    9,
     0
    ]
   },
   "classes": {
-   "SN": 9
+   "SN": 10
   }
  }
 }
