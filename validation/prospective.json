@@ -1,8 +1,21 @@
 {
- "generated": "2026-11-30T18:04:16+00:00",
- "n_weeks": 16,
- "n_tracked": 271,
+ "generated": "2026-12-07T18:03:41+00:00",
+ "n_weeks": 17,
+ "n_tracked": 299,
  "rows": [
+  {
+   "object_id": "ZTF26abyynrs",
+   "week": "2026-10-09",
+   "recorded": "2026-10-23T20:04:53+00:00",
+   "backfill": true,
+   "consensus": "insufficient",
+   "alerce_vote": "SN",
+   "tde_score": null,
+   "tns_then": null,
+   "mag": 19.433294,
+   "tns_now": "SN II",
+   "class_now": "SN"
+  },
   {
    "object_id": "ZTF26acakche",
    "week": "2026-10-23",
@@ -82,6 +95,32 @@
    "class_now": "SN"
   },
   {
+   "object_id": "ZTF26acaegqm",
+   "week": "2026-11-09",
+   "recorded": "2026-11-09T14:43:30+00:00",
+   "backfill": false,
+   "consensus": "disagree",
+   "alerce_vote": "AGN",
+   "tde_score": 0.526,
+   "tns_then": null,
+   "mag": 19.498661,
+   "tns_now": "TDE",
+   "class_now": "TDE"
+  },
+  {
+   "object_id": "ZTF26aceauio",
+   "week": "2026-11-09",
+   "recorded": "2026-11-09T14:43:30+00:00",
+   "backfill": false,
+   "consensus": "agree",
+   "alerce_vote": "SN",
+   "tde_score": 0.05,
+   "tns_then": null,
+   "mag": 18.7261,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
    "object_id": "ZTF18abtxmtl",
    "week": "2026-11-09",
    "recorded": "2026-11-09T14:43:30+00:00",
@@ -108,6 +147,19 @@
    "class_now": "SN"
   },
   {
+   "object_id": "ZTF26acerebz",
+   "week": "2026-11-09",
+   "recorded": "2026-11-09T14:43:30+00:00",
+   "backfill": false,
+   "consensus": "agree",
+   "alerce_vote": "SN",
+   "tde_score": 0.007,
+   "tns_then": null,
+   "mag": 19.558044,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
    "object_id": "ZTF26acbnmzx",
    "week": "2026-11-09",
    "recorded": "2026-11-09T14:43:30+00:00",
@@ -117,6 +169,19 @@
    "tde_score": 0.004,
    "tns_then": null,
    "mag": 19.051579,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26achsrcg",
+   "week": "2026-11-16",
+   "recorded": "2026-11-16T14:20:19+00:00",
+   "backfill": false,
+   "consensus": "disagree",
+   "alerce_vote": "Bogus",
+   "tde_score": 0.04,
+   "tns_then": null,
+   "mag": 19.1614,
    "tns_now": "SN Ia",
    "class_now": "SN"
   },
@@ -132,27 +197,79 @@
    "mag": 19.840084,
    "tns_now": "SN Ia",
    "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26achsmfk",
+   "week": "2026-11-23",
+   "recorded": "2026-11-23T17:23:50+00:00",
+   "backfill": false,
+   "consensus": "agree",
+   "alerce_vote": "SN",
+   "tde_score": 0.01,
+   "tns_then": null,
+   "mag": 19.185345,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26achvezg",
+   "week": "2026-11-30",
+   "recorded": "2026-11-30T17:53:06+00:00",
+   "backfill": false,
+   "consensus": "agree",
+   "alerce_vote": "SN",
+   "tde_score": 0.06,
+   "tns_then": null,
+   "mag": 18.004137,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26acibtjn",
+   "week": "2026-11-30",
+   "recorded": "2026-11-30T17:53:06+00:00",
+   "backfill": false,
+   "consensus": "disagree",
+   "alerce_vote": "Bogus",
+   "tde_score": 0.06,
+   "tns_then": null,
+   "mag": 18.390709,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
+  },
+  {
+   "object_id": "ZTF26acimvjg",
+   "week": "2026-11-30",
+   "recorded": "2026-11-30T17:53:06+00:00",
+   "backfill": false,
+   "consensus": "disagree",
+   "alerce_vote": "Bogus",
+   "tde_score": 0.032,
+   "tns_then": null,
+   "mag": 18.882542,
+   "tns_now": "SN Ia",
+   "class_now": "SN"
   }
  ],
  "summary": {
   "by_consensus": {
-   "agree": [
+   "insufficient": [
     5,
     0
    ],
-   "disagree": [
-    1,
+   "agree": [
+    9,
     0
    ],
-   "insufficient": [
-    4,
-    0
+   "disagree": [
+    5,
+    1
    ]
   },
   "by_alerce_vote": {
    "other / none": [
-    9,
-    0
+    18,
+    1
    ],
    "TDE": [
     1,
@@ -161,16 +278,21 @@
   },
   "by_score": {
    "not scored": [
-    1,
+    2,
     0
    ],
    "< 0.1": [
-    9,
+    16,
     0
+   ],
+   "\u2265 0.5": [
+    1,
+    1
    ]
   },
   "classes": {
-   "SN": 10
+   "SN": 18,
+   "TDE": 1
   }
  }
 }
